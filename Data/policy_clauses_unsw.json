@@ -1,0 +1,289 @@
+[
+ {
+  "clause_id": "D-1",
+  "version": "v1",
+  "normative": false,
+  "text": "The Client network is 59.166.0.0/24. The Server network is 149.171.126.0/24. The External Peer network is 175.45.176.0/24. The Infrastructure segment covers 10.40.0.0/16 and 192.168.241.0/24. The Multicast group range is 224.0.0.0/24.",
+  "sha256": "8f5dd1755cc68fe86f2696180ce55d9f52ee86e598c84549d82369e478febe5c"
+ },
+ {
+  "clause_id": "D-2",
+  "version": "v1",
+  "normative": false,
+  "text": "A connection is identified by its initiating network, destination, transport protocol, and destination service or port.",
+  "sha256": "e5ae208f5395ab6224ee271227a5e097ee6ca7af4b9dd405273c6c8c879cefe0"
+ },
+ {
+  "clause_id": "G-1",
+  "version": "v1",
+  "normative": true,
+  "text": "Any connection not permitted by a clause of this policy or by an approved change record is denied.",
+  "sha256": "087b537f89940e5959c8ae1f750ea32d07deecda2829adc267336b57a2457dee"
+ },
+ {
+  "clause_id": "P-1",
+  "version": "v1",
+  "normative": true,
+  "text": "The Client network may initiate TCP connections to hosts 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for FTP control, FTP data, HTTP, IMAP (port 143), FTP (port 21), SSH (port 22), SMTP (port 25), HTTP (port 80), any registered port (1024 to 49151), any dynamic port (49152 to 65535), SMTP and SSH.",
+  "sha256": "526ea4f29d05d750c6d711aeb4de6841be99177348e10ff6bbabaa77f91e8a87"
+ },
+ {
+  "clause_id": "P-2",
+  "version": "v1",
+  "normative": true,
+  "text": "The Client network may initiate UDP connections to hosts 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for DNS, RPC portmapper (port 111), DNS (port 53), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "ea79c36df59aab779f18b589e5083cbfdf9a1ab211ace8d6db962c79035e40d5"
+ },
+ {
+  "clause_id": "P-3",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.18 for PPTP (port 1723).",
+  "sha256": "5d5999bfbc6cb26f13237c716efef723077c3b41a3e4ea00afba12b755903353"
+ },
+ {
+  "clause_id": "P-4",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to hosts 149.171.126.10 and 149.171.126.13 for BGP (port 179).",
+  "sha256": "f4d1aff03ab018f4321360824ff6b65e42ce41e03f99276939d2e5b68fe3c3d5"
+ },
+ {
+  "clause_id": "P-5",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.12 for BGP (port 179), MySQL (port 3306) and HTTP (port 80).",
+  "sha256": "1e308199a291ac516045951cfddd01d45139832b29feade3c2fc039b8695d117"
+ },
+ {
+  "clause_id": "P-6",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.11 for BGP (port 179) and SMB (port 445).",
+  "sha256": "c7be7e7093c043cdbdfb7ceb130077ceb9fa86285d5acb083dfc7dbc012119ba"
+ },
+ {
+  "clause_id": "P-7",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.14 for BGP (port 179), SMB (port 445) and HTTP (port 80).",
+  "sha256": "136a24ce23753dadc0af91801a6f0072334bdb7ab5dc70e4d93bfe2b3bb61c37"
+ },
+ {
+  "clause_id": "P-8",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.15 for BGP (port 179) and HTTP (port 80).",
+  "sha256": "a4fa42090d0a6504d1cb7050ef2b455f9a938601f5a7f617d1236b965a7fd754"
+ },
+ {
+  "clause_id": "P-9",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.17 for BGP (port 179), AJP (port 8009), HTTP management (port 8089) and any dynamic port (49152 to 65535).",
+  "sha256": "0ddd949d84d25c03438db8d44b8777d0a883d0405d076a67addd352c35f00dfe"
+ },
+ {
+  "clause_id": "P-10",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.19 for iSCSI (port 860).",
+  "sha256": "6bfeadd001fca2f44f3b729ec2310671bfbaf5dae57ecc4725224844272b7fdb"
+ },
+ {
+  "clause_id": "P-11",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate TCP connections to host 149.171.126.16 for any dynamic port (49152 to 65535).",
+  "sha256": "c493448aae71f79c4c76981f02c8f5b04bded40956bee6780b454dc1057a9aed"
+ },
+ {
+  "clause_id": "P-12",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate UDP connections to hosts 149.171.126.11 and 149.171.126.17 for syslog (port 514).",
+  "sha256": "829ecfe056a2fdf999e6b92cdf53c682c7dacaaf5d034317957af53f5df72bf1"
+ },
+ {
+  "clause_id": "P-13",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate UDP connections to hosts 149.171.126.12 and 149.171.126.13 for syslog (port 514) and RIP (port 520).",
+  "sha256": "342f59c27c277e3c19465102270b81dabcfc7c8ee068f1f102ee58746093682a"
+ },
+ {
+  "clause_id": "P-14",
+  "version": "v1",
+  "normative": true,
+  "text": "The External Peer network may initiate UDP connections to hosts 149.171.126.10, 149.171.126.15 and 149.171.126.18 for RIP (port 520).",
+  "sha256": "6359481b0fd5d496a6cc249bbed35036329a9c0a7d25b81eb36f9b126d5736ec"
+ },
+ {
+  "clause_id": "P-15",
+  "version": "v1",
+  "normative": true,
+  "text": "The Infrastructure segment may initiate ARP connections to the Infrastructure segment for port 0.",
+  "sha256": "fb1eedc4e9aa94d806294df4ddc53698df2d7c81b6e93d942568436d7222dea4"
+ },
+ {
+  "clause_id": "P-16",
+  "version": "v1",
+  "normative": true,
+  "text": "The Infrastructure segment may initiate ICMP connections to the Infrastructure segment for any dynamic port (49152 to 65535).",
+  "sha256": "c707228dee1dcc912a8490229ff490b283a066b92d00f51bee415a1ffcd08c79"
+ },
+ {
+  "clause_id": "P-17",
+  "version": "v1",
+  "normative": true,
+  "text": "The Infrastructure segment may initiate OSPF connections to the Multicast group range for port 0.",
+  "sha256": "b6bbffe28408781d605b52efa32d4503514c7bb0c0d4a81eea0f23f0342b4ffc"
+ },
+ {
+  "clause_id": "P-18",
+  "version": "v1",
+  "normative": true,
+  "text": "The Server network may initiate TCP connections to the Client network for any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "35ff6806f355dd2e76718611e80bbe61196f5da690324a707540489918145b3f"
+ },
+ {
+  "clause_id": "P-19",
+  "version": "v1",
+  "normative": true,
+  "text": "The Server network may initiate UDP connections to the External Peer network for DNS and IAX2 (port 4569).",
+  "sha256": "a12afe825316a0d3114407c21e940ca5ed9fbccf1282ed26a9b34767e9c47306"
+ },
+ {
+  "clause_id": "P-20",
+  "version": "v1",
+  "normative": true,
+  "text": "The Server network may initiate UDP connections to the Client network for any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "a0815ab5fbb8c37d4952384503679bddd8de54d41161f5662f2e48935d7dcb06"
+ },
+ {
+  "clause_id": "CR-2015-02-18-1",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate IGMP connections to the Multicast group range for port 0.",
+  "sha256": "820ef0151670e614238082e4e4444cd33f1f77520881f34ecd8b2405803945ca"
+ },
+ {
+  "clause_id": "CR-2015-02-18-2",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.19 for FTP control, HTTP, MS-RPC (port 135), PPTP (port 1723), BGP (port 179), SMB (port 445), AJP (port 8009) and any dynamic port (49152 to 65535).",
+  "sha256": "2740076473de34495b1f9f8e78141a0add8b1701b062e1b9e678ca059d8affbb"
+ },
+ {
+  "clause_id": "CR-2015-02-18-3",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.11 for FTP control, HTTP, MS-RPC (port 135), PPTP (port 1723), MySQL (port 3306), HTTP management (port 8089) and any dynamic port (49152 to 65535).",
+  "sha256": "12deadcd739eaf7efa5d54b805b96bbf713b57c44757f34ce8f0b7ef884afc82"
+ },
+ {
+  "clause_id": "CR-2015-02-18-4",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.10 for FTP control, HTTP, MS-RPC (port 135), PPTP (port 1723), SMB (port 445) and HTTP (port 80).",
+  "sha256": "fae8defc773da531a546cbcaae0d37d5dbadc4a2851ddca5dc09f855e9c6082e"
+ },
+ {
+  "clause_id": "CR-2015-02-18-5",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.18 for FTP control, HTTP, MS-RPC (port 135), BGP (port 179), iSCSI (port 3260), MySQL (port 3306), SMB (port 445), HTTP (port 80), HTTP management (port 8089) and any dynamic port (49152 to 65535).",
+  "sha256": "69a46c9f61d4836997112b92b2e10910f5b192802c6cff6c2510d1d7e88605a6"
+ },
+ {
+  "clause_id": "CR-2015-02-18-6",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.16 for FTP control, HTTP, MS-RPC (port 135), BGP (port 179), SMB (port 445), HTTP (port 80), AJP (port 8009), HTTP alternate (port 8088) and iSCSI (port 860).",
+  "sha256": "ef51af31db39d420aa42d579f848ad126cd5b1e7f3baac31f2674f84e97796e7"
+ },
+ {
+  "clause_id": "CR-2015-02-18-7",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.13 for FTP control, HTTP, MS-RPC (port 135), MySQL (port 3306), SMB (port 445), AJP (port 8009), HTTP management (port 8089), iSCSI (port 860), any dynamic port (49152 to 65535) and SSH.",
+  "sha256": "8facd1a1dd2e9228c4998efc40e73c8c00936a4cf201ab270da5a77fa77afaf0"
+ },
+ {
+  "clause_id": "CR-2015-02-18-8",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.15 for FTP control, HTTP, PPTP (port 1723), iSCSI (port 3260), SMB (port 445), iSCSI (port 860), any dynamic port (49152 to 65535) and SSH.",
+  "sha256": "d71f68262e83cfde5e094e54a4f37c5a10753cf15c16e1b42bf298673736be3e"
+ },
+ {
+  "clause_id": "CR-2015-02-18-9",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.17 for FTP control, HTTP, PPTP (port 1723), MySQL (port 3306), SMB (port 445) and HTTP (port 80).",
+  "sha256": "b620213d0987c0bf4dedb28f0f06facd313a96818811bbcf1fbf6dc5b0b98ba0"
+ },
+ {
+  "clause_id": "CR-2015-02-18-10",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.12 for FTP control, MS-RPC (port 135), PPTP (port 1723) and SMB (port 445).",
+  "sha256": "220913b05aa214ae5f0d374f9a4fa578317a9039ef6212d5cd15d9d8b724207a"
+ },
+ {
+  "clause_id": "CR-2015-02-18-11",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate TCP connections to host 149.171.126.14 for HTTP, MS-RPC (port 135), PPTP (port 1723), MySQL (port 3306) and AJP (port 8009).",
+  "sha256": "74f8a7b7cc33ff4b84729ab90bb7ccf0cce4cc665b95635defb04f9ed9d09296"
+ },
+ {
+  "clause_id": "CR-2015-02-18-12",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate UDP connections to hosts 149.171.126.10, 149.171.126.15 and 149.171.126.18 for syslog (port 514).",
+  "sha256": "94ed363e89a57e6527e0bbd16f76c6acdc60c5d37090a41e0ffc2cfbcd63702a"
+ },
+ {
+  "clause_id": "CR-2015-02-18-13",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate UDP connections to hosts 149.171.126.14, 149.171.126.16 and 149.171.126.19 for syslog (port 514) and RIP (port 520).",
+  "sha256": "5e454fac3217b9e4cded249ff154eb972086d5059b40d096295907122337d61b"
+ },
+ {
+  "clause_id": "CR-2015-02-18-14",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The External Peer network may initiate UDP connections to hosts 149.171.126.11 and 149.171.126.17 for RIP (port 520).",
+  "sha256": "6864184acf15632c3a1d12991d54dd9122bdc37f100dde9562a0115219ab8014"
+ },
+ {
+  "clause_id": "CR-2015-02-18-15",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The Infrastructure segment may initiate ICMP connections to the External Peer network for port 0.",
+  "sha256": "b900a2b019ba9e3cac5f9ab2524e6fb214aeb92802080dedef969ccb078c76bf"
+ },
+ {
+  "clause_id": "CR-2015-02-18-16",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The Infrastructure segment may initiate TCP connections to the Infrastructure segment for any registered port (1024 to 49151).",
+  "sha256": "d1316e79e5e4b15f415ebd50a443c8747ca4d84cdb8d0e294fdd1d831b8222e1"
+ },
+ {
+  "clause_id": "CR-2015-02-18-17",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The Infrastructure segment may initiate UDP connections to the Infrastructure segment for DNS and NetBIOS datagram (port 138).",
+  "sha256": "3ae5e6f9ce75776113b3f12dbc05db2de8bf90ba8d335026ff1381fb9e47d2cd"
+ },
+ {
+  "clause_id": "CR-2015-02-18-18",
+  "version": "v2",
+  "normative": true,
+  "text": "Approved change, effective from policy version 2: The Server network may initiate TCP connections to the External Peer network for FTP data.",
+  "sha256": "855c24398918342445ce6c554ba8547b9e9aa1f795ff381c1efd392608fe9fa9"
+ }
+]

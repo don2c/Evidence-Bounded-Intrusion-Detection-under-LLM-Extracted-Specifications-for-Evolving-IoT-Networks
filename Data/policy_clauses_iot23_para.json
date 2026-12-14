@@ -1,0 +1,58 @@
+[
+ {
+  "clause_id": "A-1",
+  "version": "v1",
+  "normative": false,
+  "default_deny": false,
+  "text": "Addressing: the household LAN spans 192.168.1.0/24. The gateway is 192.168.1.1. IoT devices are 192.168.1.195 and 192.168.1.198. Every other address is on the Internet.",
+  "sha256": "81346de0cc470927e0e0d17d44b57cd1c1bd096e4cdb2e5f4381a06391c513fb"
+ },
+ {
+  "clause_id": "A-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": true,
+  "text": "Traffic that no section of this standard or approved change ticket allows is blocked.",
+  "sha256": "aa45b9bccc809cac2e5126380966abe42c8154b4f37b8c14467220cff66d9ffc"
+ },
+ {
+  "clause_id": "S-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IoT devices are allowed to open UDP sessions towards host 192.168.1.1 for DNS on port 53.",
+  "sha256": "4b5e31672e7206d17cc28432aab5f4b1fb8906f90dc0cc606877d2f03c5a11f5"
+ },
+ {
+  "clause_id": "S-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IoT devices are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "118d1950c0e7a5088f12a0f3101b6cdea2892d2c2b5202bac86ab134bb8b8a73"
+ },
+ {
+  "clause_id": "S-3",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IoT devices are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "f1fe4debd9a2c6bbbe2f7efb91a03f1493d578895cf7be8b710770197a25d0fd"
+ },
+ {
+  "clause_id": "S-4",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open ICMP sessions towards host 192.168.1.198 for traffic without a port number.",
+  "sha256": "480fafe376e8876165a3a22a0fc2ee83fa6f8e097ce3c744ea9a53bbfc699d52"
+ },
+ {
+  "clause_id": "CT-1222-1",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 22 December 2018, applying from policy version 2. IoT devices are allowed to open TCP sessions towards hosts on the Internet for port 1 and DNS on port 53.",
+  "sha256": "7648c798b3c4fdd4a9bb4a303dbc722fb0a2880b9c7bb7fabb5622ce65467e6e"
+ }
+]

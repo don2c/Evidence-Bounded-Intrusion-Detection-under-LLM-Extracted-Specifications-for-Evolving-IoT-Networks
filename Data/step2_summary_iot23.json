@@ -1,0 +1,458 @@
+{
+ "window": [
+  "2018-12-21T14:50:16.870899916",
+  "2018-12-22T12:36:39.268100023"
+ ],
+ "window_start_epoch": 1545403816.8709,
+ "window_hours": 21.77,
+ "rows_in_window": {
+  "CTU-IoT-Malware-Capture-34-1": 22223,
+  "CTU-IoT-Malware-Capture-36-1": 12378159
+ },
+ "labels": {
+  "Malicious|Okiru": 12361485,
+  "Malicious|DDoS": 14394,
+  "Malicious|C&C-HeartBeat": 14234,
+  "Malicious|C&C": 5851,
+  "Benign|-": 4296,
+  "Malicious|PartOfAHorizontalPortScan": 122
+ },
+ "hourly": {
+  "0": {
+   "Benign|-": 239,
+   "Malicious|C&C": 716,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569600
+  },
+  "1": {
+   "Benign|-": 241,
+   "Malicious|C&C": 821,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569441
+  },
+  "2": {
+   "Benign|-": 283,
+   "Malicious|C&C": 802,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569351
+  },
+  "3": {
+   "Benign|-": 251,
+   "Malicious|C&C": 907,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 568933
+  },
+  "4": {
+   "Benign|-": 219,
+   "Malicious|C&C": 173,
+   "Malicious|C&C-HeartBeat": 653,
+   "Malicious|Okiru": 562994
+  },
+  "5": {
+   "Benign|-": 245,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 567792
+  },
+  "6": {
+   "Benign|-": 418,
+   "Malicious|PartOfAHorizontalPortScan": 121,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569601
+  },
+  "7": {
+   "Benign|-": 122,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569762
+  },
+  "8": {
+   "Benign|-": 129,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 559005
+  },
+  "9": {
+   "Benign|-": 236,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569443
+  },
+  "10": {
+   "Benign|-": 122,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569282
+  },
+  "11": {
+   "Benign|-": 275,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569513
+  },
+  "12": {
+   "Benign|-": 209,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 566498
+  },
+  "13": {
+   "Benign|-": 107,
+   "Malicious|C&C": 5,
+   "Malicious|C&C-HeartBeat": 651,
+   "Malicious|Okiru": 567519
+  },
+  "14": {
+   "Benign|-": 114,
+   "Malicious|C&C": 167,
+   "Malicious|PartOfAHorizontalPortScan": 1,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 561748
+  },
+  "15": {
+   "Benign|-": 133,
+   "Malicious|C&C": 436,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569760
+  },
+  "16": {
+   "Benign|-": 95,
+   "Malicious|C&C": 292,
+   "Malicious|C&C-HeartBeat": 653,
+   "Malicious|Okiru": 568409
+  },
+  "17": {
+   "Benign|-": 69,
+   "Malicious|C&C": 354,
+   "Malicious|DDoS": 14260,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 564517
+  },
+  "18": {
+   "Benign|-": 170,
+   "Malicious|C&C": 241,
+   "Malicious|C&C-HeartBeat": 653,
+   "Malicious|Okiru": 569603
+  },
+  "19": {
+   "Benign|-": 93,
+   "Malicious|C&C": 218,
+   "Malicious|DDoS": 39,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569119
+  },
+  "20": {
+   "Benign|-": 267,
+   "Malicious|C&C": 490,
+   "Malicious|DDoS": 95,
+   "Malicious|C&C-HeartBeat": 654,
+   "Malicious|Okiru": 569510
+  },
+  "21": {
+   "Benign|-": 259,
+   "Malicious|C&C": 229,
+   "Malicious|C&C-HeartBeat": 506,
+   "Malicious|Okiru": 440085
+  }
+ },
+ "keys": {
+  "device|external|udp|port:123": {
+   "benign_total": 2949,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "0": 158,
+    "1": 187,
+    "2": 205,
+    "3": 212,
+    "4": 201,
+    "5": 199,
+    "6": 215,
+    "7": 110,
+    "8": 114,
+    "9": 136,
+    "10": 108,
+    "11": 164,
+    "12": 172,
+    "13": 99,
+    "14": 60,
+    "15": 79,
+    "16": 70,
+    "17": 55,
+    "18": 94,
+    "19": 71,
+    "20": 116,
+    "21": 124
+   },
+   "malicious_by_hour": {}
+  },
+  "device|192.168.1.1|udp|port:53": {
+   "benign_total": 938,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "1": 43,
+    "2": 67,
+    "3": 26,
+    "5": 33,
+    "6": 187,
+    "9": 79,
+    "11": 97,
+    "12": 29,
+    "15": 37,
+    "16": 15,
+    "18": 64,
+    "20": 137,
+    "21": 124
+   },
+   "malicious_by_hour": {}
+  },
+  "external|192.168.1.198|icmp|icmp:0": {
+   "benign_total": 115,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "0": 6,
+    "1": 3,
+    "2": 4,
+    "3": 3,
+    "4": 8,
+    "5": 5,
+    "6": 7,
+    "7": 3,
+    "8": 5,
+    "9": 8,
+    "10": 4,
+    "11": 5,
+    "12": 4,
+    "13": 3,
+    "14": 5,
+    "15": 7,
+    "16": 5,
+    "17": 9,
+    "18": 3,
+    "19": 10,
+    "20": 5,
+    "21": 3
+   },
+   "malicious_by_hour": {}
+  },
+  "external|192.168.1.198|icmp|icmp:1": {
+   "benign_total": 97,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "0": 5,
+    "1": 5,
+    "2": 3,
+    "3": 5,
+    "4": 4,
+    "5": 4,
+    "6": 5,
+    "7": 4,
+    "8": 7,
+    "9": 8,
+    "10": 5,
+    "11": 4,
+    "12": 2,
+    "13": 3,
+    "14": 3,
+    "15": 7,
+    "16": 2,
+    "17": 1,
+    "18": 3,
+    "19": 5,
+    "20": 7,
+    "21": 5
+   },
+   "malicious_by_hour": {}
+  },
+  "external|192.168.1.198|icmp|icmp:13": {
+   "benign_total": 66,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "0": 3,
+    "1": 2,
+    "2": 4,
+    "3": 4,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 5,
+    "8": 2,
+    "9": 3,
+    "10": 4,
+    "11": 3,
+    "12": 2,
+    "13": 1,
+    "14": 1,
+    "15": 2,
+    "16": 2,
+    "17": 4,
+    "18": 6,
+    "19": 6,
+    "20": 1,
+    "21": 2
+   },
+   "malicious_by_hour": {}
+  },
+  "device|external|tcp|port:80": {
+   "benign_total": 65,
+   "malicious_total": 14393,
+   "benign_by_hour": {
+    "0": 65
+   },
+   "malicious_by_hour": {
+    "17": 14260,
+    "19": 38,
+    "20": 95
+   }
+  },
+  "device|external|tcp|port:53": {
+   "benign_total": 41,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "14": 41
+   },
+   "malicious_by_hour": {}
+  },
+  "external|192.168.1.198|icmp|icmp:10": {
+   "benign_total": 15,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "0": 1,
+    "1": 1,
+    "4": 3,
+    "5": 1,
+    "6": 1,
+    "8": 1,
+    "9": 2,
+    "10": 1,
+    "15": 1,
+    "16": 1,
+    "19": 1,
+    "20": 1
+   },
+   "malicious_by_hour": {}
+  },
+  "device|external|tcp|port:1": {
+   "benign_total": 4,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "14": 4
+   },
+   "malicious_by_hour": {}
+  },
+  "external|192.168.1.198|icmp|icmp:3": {
+   "benign_total": 3,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "3": 1,
+    "13": 1,
+    "21": 1
+   },
+   "malicious_by_hour": {}
+  },
+  "device|192.168.1.1|udp|port:67": {
+   "benign_total": 2,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "11": 2
+   },
+   "malicious_by_hour": {}
+  },
+  "gateway|192.168.1.195|tcp|port:22": {
+   "benign_total": 1,
+   "malicious_total": 0,
+   "benign_by_hour": {
+    "0": 1
+   },
+   "malicious_by_hour": {}
+  },
+  "device|external|tcp|port:6667": {
+   "benign_total": 0,
+   "malicious_total": 5851,
+   "benign_by_hour": {},
+   "malicious_by_hour": {
+    "0": 716,
+    "1": 821,
+    "2": 802,
+    "3": 907,
+    "4": 173,
+    "13": 5,
+    "14": 167,
+    "15": 436,
+    "16": 292,
+    "17": 354,
+    "18": 241,
+    "19": 218,
+    "20": 490,
+    "21": 229
+   }
+  },
+  "device|external|tcp|port:ephemeral": {
+   "benign_total": 0,
+   "malicious_total": 14355,
+   "benign_by_hour": {},
+   "malicious_by_hour": {
+    "0": 654,
+    "1": 654,
+    "2": 654,
+    "3": 654,
+    "4": 653,
+    "5": 654,
+    "6": 775,
+    "7": 654,
+    "8": 654,
+    "9": 654,
+    "10": 654,
+    "11": 654,
+    "12": 654,
+    "13": 651,
+    "14": 654,
+    "15": 654,
+    "16": 653,
+    "17": 654,
+    "18": 653,
+    "19": 654,
+    "20": 654,
+    "21": 506
+   }
+  },
+  "device|external|udp|port:256": {
+   "benign_total": 0,
+   "malicious_total": 1,
+   "benign_by_hour": {},
+   "malicious_by_hour": {
+    "14": 1
+   }
+  },
+  "device|external|udp|port:5376": {
+   "benign_total": 0,
+   "malicious_total": 1,
+   "benign_by_hour": {},
+   "malicious_by_hour": {
+    "19": 1
+   }
+  },
+  "device|external|tcp|port:37215": {
+   "benign_total": 0,
+   "malicious_total": 12361485,
+   "benign_by_hour": {},
+   "malicious_by_hour": {
+    "0": 569600,
+    "1": 569441,
+    "2": 569351,
+    "3": 568933,
+    "4": 562994,
+    "5": 567792,
+    "6": 569601,
+    "7": 569762,
+    "8": 559005,
+    "9": 569443,
+    "10": 569282,
+    "11": 569513,
+    "12": 566498,
+    "13": 567519,
+    "14": 561748,
+    "15": 569760,
+    "16": 568409,
+    "17": 564517,
+    "18": 569603,
+    "19": 569119,
+    "20": 569510,
+    "21": 440085
+   }
+  }
+ },
+ "seconds": 119.6
+}

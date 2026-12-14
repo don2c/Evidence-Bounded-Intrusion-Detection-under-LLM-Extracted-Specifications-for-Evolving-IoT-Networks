@@ -1,0 +1,58 @@
+[
+ {
+  "clause_id": "D-1",
+  "version": "v1",
+  "normative": false,
+  "default_deny": false,
+  "text": "Address plan: the home network is 192.168.1.0/24. The gateway is 192.168.1.1. IoT devices are 192.168.1.195 and 192.168.1.198. Every other address is on the Internet.",
+  "sha256": "4dc82c3d2b23402e70688a982a59ffd5d51941f6bf04f942d2537926303791d8"
+ },
+ {
+  "clause_id": "G-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": true,
+  "text": "Any connection not permitted by a clause of this policy or by an approved change record is denied.",
+  "sha256": "087b537f89940e5959c8ae1f750ea32d07deecda2829adc267336b57a2457dee"
+ },
+ {
+  "clause_id": "P-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IoT devices may initiate UDP connections to host 192.168.1.1 for DNS (port 53).",
+  "sha256": "182bed61e0eecc279cb1a5ac874283ca7bddc8f348dd5f605e6c48fe3cc9f5aa"
+ },
+ {
+  "clause_id": "P-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IoT devices may initiate TCP connections to the Internet for HTTP (port 80).",
+  "sha256": "44dd640e81b2445958049759b5f9ed84da7d4a53e48cdaa860e7334b857f9de6"
+ },
+ {
+  "clause_id": "P-3",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IoT devices may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "fc5d4a8eb1854c8393d9b353b1c9e2ba718d6674cd031ae7f12c54f0e2ec9f0c"
+ },
+ {
+  "clause_id": "P-4",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate ICMP connections to host 192.168.1.198 without a port number.",
+  "sha256": "93deb8cee210642fd6527abcfbaca1f7205121d8c66413fc8f1c761a944296b5"
+ },
+ {
+  "clause_id": "CR-2018-12-22-1",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: IoT devices may initiate TCP connections to the Internet for port 1 and DNS (port 53).",
+  "sha256": "8e50338a56dfad1a63a23b5274f414cc6fb3b3f9dbf67bf752e1f7da2a93361e"
+ }
+]

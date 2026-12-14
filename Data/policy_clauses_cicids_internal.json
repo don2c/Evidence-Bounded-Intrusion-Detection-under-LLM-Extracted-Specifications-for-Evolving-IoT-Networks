@@ -1,0 +1,578 @@
+[
+ {
+  "clause_id": "D-1",
+  "version": "v1",
+  "normative": false,
+  "default_deny": false,
+  "text": "Address plan: the VPC is 172.31.0.0/16. Subnets 64 to 69 are 172.31.64.0/24 to 172.31.69.0/24. Named hosts: VPC DNS resolver 172.31.0.2, Web proxy 172.31.64.103, Web server 172.31.69.25, instance metadata service 169.254.169.254. Multicast group range 224.0.0.0/4. Every other address is on the Internet.",
+  "sha256": "2984bc6e25cfce6e95fd7dc4a7b8e9e8458f1d0e7fdbafbc6083cbbcb9c3d346"
+ },
+ {
+  "clause_id": "G-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": true,
+  "text": "Any connection not permitted by a clause of this policy or by an approved change record is denied.",
+  "sha256": "087b537f89940e5959c8ae1f750ea32d07deecda2829adc267336b57a2457dee"
+ },
+ {
+  "clause_id": "P-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The VPC DNS resolver may initiate UDP connections to Subnet 64 (172.31.64.0/24) and Subnet 67 (172.31.67.0/24) for any dynamic port (49152 to 65535).",
+  "sha256": "097c549ede81c95ec6a2354b31abb1c7f4d81592bd6794b6e2f60266d24e14ce"
+ },
+ {
+  "clause_id": "P-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate IP protocol 0 connections to the Internet, Subnet 64 (172.31.64.0/24), Subnet 65 (172.31.65.0/24), Subnet 66 (172.31.66.0/24), Subnet 67 (172.31.67.0/24), Subnet 68 (172.31.68.0/24) and Subnet 69 (172.31.69.0/24) without a port number.",
+  "sha256": "5c3f72e199a0ffcaddadda7bccea7aa1d834eec33fed32128f2a67d853e72080"
+ },
+ {
+  "clause_id": "P-3",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate TCP connections to Subnet 65 (172.31.65.0/24) for RPC endpoint mapper (port 135), NetBIOS session (port 139), FTP (port 21), SSH (port 22), Telnet (port 23), RDP (port 3389), HTTPS (port 443), SMB (port 445), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "59d4910a861d6e583ffc337b9ce186c47da0a72aefa5bb3ba5697ed5912790bd"
+ },
+ {
+  "clause_id": "P-4",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate TCP connections to Subnet 66 (172.31.66.0/24) for RPC endpoint mapper (port 135), NetBIOS session (port 139), FTP (port 21), SSH (port 22), Telnet (port 23), RDP (port 3389), HTTPS (port 443), SMB (port 445), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "9902de62bb45b810b3d7e4217995198c595a5f5ee51e72cae1319e59565b0724"
+ },
+ {
+  "clause_id": "P-5",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate TCP connections to Subnet 64 (172.31.64.0/24) and Subnet 67 (172.31.67.0/24) for RPC endpoint mapper (port 135), NetBIOS session (port 139), SSH (port 22), Telnet (port 23), RDP (port 3389), HTTPS (port 443), SMB (port 445), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "f2d3b9bade9e1d9818b1b9b2fa3605c48bbabc0a248a061230bb2bde54c2cc4c"
+ },
+ {
+  "clause_id": "P-6",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate TCP connections to Subnet 69 (172.31.69.0/24) for SSH (port 22), Telnet (port 23), RDP (port 3389), HTTPS (port 443), SMB (port 445), HTTP (port 80), port 81, any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "d3165fb9d47179bba0c22f83fb9f46fc8caed7e2a1a23393c2c68f7bb21a5f16"
+ },
+ {
+  "clause_id": "P-7",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate TCP connections to Subnet 68 (172.31.68.0/24) for SSH (port 22), Telnet (port 23), RDP (port 3389), HTTPS (port 443), SMB (port 445), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "13ce870fbb58cffc9da059a9619624ff300f23f9d2ec9a52f42fdb1d08b6e897"
+ },
+ {
+  "clause_id": "P-8",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate TCP connections to host 172.31.64.103 for web proxy (port 3128), RDP (port 3389), SMB (port 445) and any dynamic port (49152 to 65535).",
+  "sha256": "8ce460ee1d0506a38f29f11f232e25c6a2fb12939477e3dc3530b552dbd1f58f"
+ },
+ {
+  "clause_id": "P-9",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate UDP connections to Subnet 65 (172.31.65.0/24), Subnet 66 (172.31.66.0/24) and Subnet 67 (172.31.67.0/24) for NetBIOS name service (port 137).",
+  "sha256": "d3d5b1dc4e501a783d541031c5277acae0a238fb2ff2e6abe8653453efc52132"
+ },
+ {
+  "clause_id": "P-10",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Internet may initiate UDP connections to Subnet 64 (172.31.64.0/24) for NetBIOS name service (port 137) and any registered port (1024 to 49151).",
+  "sha256": "746b92a7b07d13203e03758a291650c429c033702de17d6caca76023931a7b70"
+ },
+ {
+  "clause_id": "P-11",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate IP protocol 0 connections to the Internet and the Multicast group range without a port number.",
+  "sha256": "4603ec5586d70deb550d973f3431b2646bb75c15479d7c854192d3953b2c5e12"
+ },
+ {
+  "clause_id": "P-12",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "02d28f6606475205b02d0b37827cae72152dbdc035d2a17eaf11a825eb589213"
+ },
+ {
+  "clause_id": "P-13",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate TCP connections to host 169.254.169.254 for HTTP (port 80).",
+  "sha256": "215335003a4eaf28c13c35c80600defdbf89090465b90c0001fa59f0e55ee05d"
+ },
+ {
+  "clause_id": "P-14",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "0e8b68c4d0b86272e35427f769aba503c66785a1137f9270d6e8db18600a0371"
+ },
+ {
+  "clause_id": "P-15",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate UDP connections to Subnet 64 (172.31.64.0/24) for NetBIOS name service (port 137), NetBIOS datagram (port 138) and DHCP (port 67).",
+  "sha256": "ec570239c977e6eb06e6490a2d2446244d339ed83259143c37cabe661d003867"
+ },
+ {
+  "clause_id": "P-16",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "d552ac17822ff4f1da615342d1d7c2680b0cf1a8d40adf4af3d23625799870d9"
+ },
+ {
+  "clause_id": "P-17",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 64 (172.31.64.0/24) may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "ef57cc60e30d222ffc4a3083170515991d0626aecb06bfedfe0b844d8705d036"
+ },
+ {
+  "clause_id": "P-18",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate IP protocol 0 connections to the Internet and the Multicast group range without a port number.",
+  "sha256": "5ceb0d196ab3080593ab6977e66ad0120f02e9b5e07e95a52a0480b26a9a31bd"
+ },
+ {
+  "clause_id": "P-19",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "2914439afc197191229f2eb416355cd77d0a4e6ef6156d3e8ab9982751638a3a"
+ },
+ {
+  "clause_id": "P-20",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate TCP connections to host 169.254.169.254 for HTTP (port 80).",
+  "sha256": "c5a6cee6a84a756e26bde78bd723e8f614b9cf0ebc3d6d131b621923c42612a7"
+ },
+ {
+  "clause_id": "P-21",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "0ab57b8bc95ce392443ac39758e222447852a5b13bc90674bb58782645c786af"
+ },
+ {
+  "clause_id": "P-22",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate UDP connections to Subnet 65 (172.31.65.0/24) for NetBIOS name service (port 137), NetBIOS datagram (port 138) and DHCP (port 67).",
+  "sha256": "75e655a60375df16703bec83e87c2de2921e13e696a70870dda1dbc0066bab62"
+ },
+ {
+  "clause_id": "P-23",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "86596d96c41f3c559323d625f0f6420d8ac1a6a8b2a2fa4e7db9e448fd27bfab"
+ },
+ {
+  "clause_id": "P-24",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 65 (172.31.65.0/24) may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "df49feff4e59499bae84ef5a376b24d1b669f9fca326ae39007fa9c73ee896f9"
+ },
+ {
+  "clause_id": "P-25",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate IP protocol 0 connections to the Internet and the Multicast group range without a port number.",
+  "sha256": "54a18c5229cfc1d8649d2a4ad6abf6db62e4526136928b81d30fdec8d01911eb"
+ },
+ {
+  "clause_id": "P-26",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "78ff663a9b91f76bbfbda9b3175e4ea10569a0e17cb220d74bc14444975652ac"
+ },
+ {
+  "clause_id": "P-27",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate TCP connections to host 169.254.169.254 for HTTP (port 80).",
+  "sha256": "2378aa069b37d266c54d53b94ef35872719cac2743a493cba955421b713b6d5b"
+ },
+ {
+  "clause_id": "P-28",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "a7616a3ba2858a5f84c7fa42b5766dfc2a199bc2d63a4541ad54e6f0ef950eed"
+ },
+ {
+  "clause_id": "P-29",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate UDP connections to Subnet 66 (172.31.66.0/24) for NetBIOS name service (port 137), NetBIOS datagram (port 138) and DHCP (port 67).",
+  "sha256": "1b19a5b34e946895e1680c372305ab8e631a6de016133c15baa3105f1b8d2097"
+ },
+ {
+  "clause_id": "P-30",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "0459bef89aa1300997aae62049d44f872a63034301909da849e2f85d0887f7a5"
+ },
+ {
+  "clause_id": "P-31",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 66 (172.31.66.0/24) may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "68d5db2762993c2cfbcff1c417eb5142ee494e1ed4c49e7e1574ef5d21226af5"
+ },
+ {
+  "clause_id": "P-32",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate IP protocol 0 connections to the Internet and the Multicast group range without a port number.",
+  "sha256": "8f109ef4b4a92193ea6c22c1474d53ba30d24b096d3c9f84ce1158b6ba0a8b56"
+ },
+ {
+  "clause_id": "P-33",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "9234aefbbad9ddd5b9f9f3fd50bc93d54e930bb0f3aa1ea827a23a14298c870e"
+ },
+ {
+  "clause_id": "P-34",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate TCP connections to host 169.254.169.254 for HTTP (port 80).",
+  "sha256": "8e4215dd50fe898241247630fa2a5c86053dc386d976808d102560a940865c28"
+ },
+ {
+  "clause_id": "P-35",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate UDP connections to the Internet for NTP (port 123) and HTTPS (port 443).",
+  "sha256": "847415c846e0062df11512b003cb52953c2765c4a25594d81349e696a44d99e6"
+ },
+ {
+  "clause_id": "P-36",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate UDP connections to Subnet 67 (172.31.67.0/24) for NetBIOS name service (port 137), NetBIOS datagram (port 138) and DHCP (port 67).",
+  "sha256": "2ff88cafe9cee5d40280cf07a1222846c721c3fd7120e48ab62b1f0be81a79b1"
+ },
+ {
+  "clause_id": "P-37",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "359a8a51a070fd289247d92527807a9d6dbdd80f2ebd23b72678c2eb6735b721"
+ },
+ {
+  "clause_id": "P-38",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 67 (172.31.67.0/24) may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "5ea4364dd07774b066b946c80f1eacfe83723cc8807c63ed686773fd0821e245"
+ },
+ {
+  "clause_id": "P-39",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 68 (172.31.68.0/24) may initiate IP protocol 0 connections to the Internet and the Multicast group range without a port number.",
+  "sha256": "0dffbb36559996dd573dc1779fc97c1747b63c55048406f743b5c4a2c0cf4dcc"
+ },
+ {
+  "clause_id": "P-40",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 68 (172.31.68.0/24) may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "28492a79f83900033e27076ff4c4329f0bb0c9de0bfb30c90427c1b4eeac5977"
+ },
+ {
+  "clause_id": "P-41",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 68 (172.31.68.0/24) may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "8db13d7e49bbdb56e0a79a2b6cd1587011a75041bd0f144c7496088d5493c8df"
+ },
+ {
+  "clause_id": "P-42",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 68 (172.31.68.0/24) may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "3e1c57c13b9937e56d197c44e563869b6a02e0a11abb31177c91759a8f7acc47"
+ },
+ {
+  "clause_id": "P-43",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 68 (172.31.68.0/24) may initiate UDP connections to Subnet 68 (172.31.68.0/24) for DHCP (port 67).",
+  "sha256": "b1697a5f5454a6ebfd94b8c3daf518702ba5bec5aafe9cf8589893e3412878d4"
+ },
+ {
+  "clause_id": "P-44",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 68 (172.31.68.0/24) may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "7a3d818b9082c3e5baadf3404aa246eeb9b36bb8f7f2124e866bac74c339b9cf"
+ },
+ {
+  "clause_id": "P-45",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 69 (172.31.69.0/24) may initiate IP protocol 0 connections to the Internet and the Multicast group range without a port number.",
+  "sha256": "f1d1e2145705a4d23d12303f72bfa9e24394ae7b55295de7cf3f2748d55fe72a"
+ },
+ {
+  "clause_id": "P-46",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 69 (172.31.69.0/24) may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "9e35bb8a56878ba91b222716e97fdce4d3b8552a2317ab65087510ccbc35a3fb"
+ },
+ {
+  "clause_id": "P-47",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 69 (172.31.69.0/24) may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "d576e307b4610de5a77f412f040e6c017886d00b2d9b95574f954fbeab692b33"
+ },
+ {
+  "clause_id": "P-48",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 69 (172.31.69.0/24) may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "8b06bf88d1237ede083a06965e76f67b96e2e63ac8bf76e79f65a241c44f3c45"
+ },
+ {
+  "clause_id": "P-49",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 69 (172.31.69.0/24) may initiate UDP connections to Subnet 69 (172.31.69.0/24) for DHCP (port 67).",
+  "sha256": "9c86a87eea5030dc8d08589decba9ad4c5d40edc190002e0775b496f6c6554b0"
+ },
+ {
+  "clause_id": "P-50",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Subnet 69 (172.31.69.0/24) may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "6cc037da63221e086f42aaf27303a5746eebcdff39c9041d84d7e3d4bd05f117"
+ },
+ {
+  "clause_id": "P-51",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The instance metadata service may initiate TCP connections to Subnet 64 (172.31.64.0/24), Subnet 65 (172.31.65.0/24), Subnet 66 (172.31.66.0/24) and Subnet 67 (172.31.67.0/24) for any dynamic port (49152 to 65535).",
+  "sha256": "76f9c600da6973a1a94f4169c41fd6a91c4c5acba526440b0ac536368ad09048"
+ },
+ {
+  "clause_id": "P-52",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The instance metadata service may initiate TCP connections to host 172.31.64.103 for any dynamic port (49152 to 65535).",
+  "sha256": "e605139d2864c7a3ba8679fe5c0e60c3a170ba15b27e1ca03ad7d262311afbb3"
+ },
+ {
+  "clause_id": "P-53",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy may initiate IP protocol 0 connections to the Internet without a port number.",
+  "sha256": "c41a9a3238120db8c59f71e5ef09cc41a9484bbd12636b64628750e1201ad270"
+ },
+ {
+  "clause_id": "P-54",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy may initiate TCP connections to the Internet for HTTPS (port 443), HTTP (port 80), any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "efba99791f13453362e571d7fcbd3c984ca672801b80e64518b5b633e03e4a4f"
+ },
+ {
+  "clause_id": "P-55",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy may initiate TCP connections to host 169.254.169.254 for HTTP (port 80).",
+  "sha256": "509739a71461a8f6ead3588dae828ed18f78b2f00ce53b8bf931b4b851e6ae38"
+ },
+ {
+  "clause_id": "P-56",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy may initiate UDP connections to host 172.31.0.2 for DNS (port 53).",
+  "sha256": "e17287398981fbaaea99325c6b532c853009a09746480ba041f4daac14554bae"
+ },
+ {
+  "clause_id": "P-57",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web server may initiate UDP connections to the Internet for HTTP (port 80).",
+  "sha256": "8a77e3cd57633f2247cf46827f8a1b2d191fe45d92bde8724c6e2f08ba3b4c86"
+ },
+ {
+  "clause_id": "CR-2018-02-20-1",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The VPC DNS resolver may initiate UDP connections to Subnet 66 (172.31.66.0/24) for any dynamic port (49152 to 65535).",
+  "sha256": "74357f84e27c345af9c0641921138d29b0efe3e4753e3424a074ad4c6357a3e5"
+ },
+ {
+  "clause_id": "CR-2018-02-20-2",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate TCP connections to Subnet 68 (172.31.68.0/24) for RPC endpoint mapper (port 135) and NetBIOS session (port 139).",
+  "sha256": "ba74fcb3cff6eecf2d513657cad97e4f55394139c78078df640c050171598cd2"
+ },
+ {
+  "clause_id": "CR-2018-02-20-3",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate TCP connections to Subnet 69 (172.31.69.0/24) for RPC endpoint mapper (port 135), NetBIOS session (port 139) and FTP (port 21).",
+  "sha256": "a454a78d3f1897c283017940c04506a92f5f11123bcaf9f2f37d3cc3b2e62aa4"
+ },
+ {
+  "clause_id": "CR-2018-02-20-4",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate TCP connections to Subnet 64 (172.31.64.0/24) and Subnet 67 (172.31.67.0/24) for FTP (port 21).",
+  "sha256": "e7ba443507bc63982f33f6fe12035e5818260affd213d1ccd1d2fa7387ba0970"
+ },
+ {
+  "clause_id": "CR-2018-02-20-5",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate TCP connections to host 172.31.69.25 for SSH (port 22), Telnet (port 23), SMB (port 445) and any registered port (1024 to 49151).",
+  "sha256": "447dbbe822e0086e67e820e294eec91f95efbb1a63ec117f575ab1397ebdc8cf"
+ },
+ {
+  "clause_id": "CR-2018-02-20-6",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate TCP connections to Subnet 66 (172.31.66.0/24) for HTTP (port 80).",
+  "sha256": "007cb173b5f6bfb56fbd913b844de58b2c9f1df7613b9df081a49de21f64aeb5"
+ },
+ {
+  "clause_id": "CR-2018-02-20-7",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate UDP connections to Subnet 65 (172.31.65.0/24), Subnet 67 (172.31.67.0/24) and Subnet 69 (172.31.69.0/24) for any registered port (1024 to 49151).",
+  "sha256": "800435c64b1ff7d3d45558a100e32afd90c2fe018738978c36d5685bcb329408"
+ },
+ {
+  "clause_id": "CR-2018-02-20-8",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate UDP connections to Subnet 64 (172.31.64.0/24) for any dynamic port (49152 to 65535).",
+  "sha256": "a1e0ec72778985cd03c99b18cef57fb9b514ccaad1ca4889154e90e5173de016"
+ },
+ {
+  "clause_id": "CR-2018-02-20-9",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: Subnet 64 (172.31.64.0/24) may initiate UDP connections to the Internet for any registered port (1024 to 49151).",
+  "sha256": "854c2d705e9da88ac7cfd0792c28ece968374eab0f04711b3d5857b51d56e1d3"
+ },
+ {
+  "clause_id": "CR-2018-02-20-10",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: Subnet 66 (172.31.66.0/24) may initiate UDP connections to the Internet for any registered port (1024 to 49151).",
+  "sha256": "c47585cf3b17ae50d18367448c5f4029f5cf7fa9fe0b502be30734f7e730e9a8"
+ },
+ {
+  "clause_id": "CR-2018-02-20-11",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: Subnet 67 (172.31.67.0/24) may initiate UDP connections to the Internet for any registered port (1024 to 49151).",
+  "sha256": "9effad4913363a85ee45f7d0a8ec76488481bb9138871374cf8a9dd2014fdb5d"
+ },
+ {
+  "clause_id": "CR-2018-02-20-12",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Web proxy may initiate UDP connections to the Internet for NTP (port 123).",
+  "sha256": "e3f61ba6ee9233700f89453c1a5aa2567de7ef48c081bb2b9ac0f8f99e21af90"
+ },
+ {
+  "clause_id": "CR-2018-02-20-13",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Web server may initiate TCP connections to the Internet for any registered port (1024 to 49151) and any dynamic port (49152 to 65535).",
+  "sha256": "6daab94b598b05e99a1b6d258ac65d7104f0aa8b714b80b7bb858b5a0885e7c7"
+ }
+]

@@ -1,0 +1,930 @@
+[
+ {
+  "clause_id": "A-1",
+  "version": "v1",
+  "normative": false,
+  "default_deny": false,
+  "text": "Addressing: the cloud network spans 172.31.0.0/16. Subnets 64 to 69 are 172.31.64.0/24 to 172.31.69.0/24. Named hosts: VPC DNS resolver 172.31.0.2, Web proxy 172.31.64.103, Web server 172.31.69.25, instance metadata service 169.254.169.254. Multicast group range 224.0.0.0/4. Every other address is on the Internet.",
+  "sha256": "eb1e23d10021174da52bbcbbccb206215587310ca25c38a829a3f962c5541f67"
+ },
+ {
+  "clause_id": "A-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": true,
+  "text": "Traffic that no section of this standard or approved change ticket allows is blocked.",
+  "sha256": "aa45b9bccc809cac2e5126380966abe42c8154b4f37b8c14467220cff66d9ffc"
+ },
+ {
+  "clause_id": "S-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The VPC DNS resolver is allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24) and hosts in Subnet 67 (172.31.67.0/24) for any port in the dynamic range 49152 to 65535.",
+  "sha256": "2da6ef1c920995693fbce177a20f3fe884fd44263fb61ccd58d09019019228f3"
+ },
+ {
+  "clause_id": "S-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open IP protocol 0 sessions towards hosts on the Internet, hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for traffic without a port number.",
+  "sha256": "5c23a198441e5f5d5a80bbc4e0d9d8921502a3672d3fa479f4abc1846906d925"
+ },
+ {
+  "clause_id": "S-3",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24) and hosts in Subnet 67 (172.31.67.0/24) for RPC endpoint mapper on port 135.",
+  "sha256": "c1febdcda7ed9a25037e97246cf4bdc3c64a2618d9f0119e1ce000226a0cd9c5"
+ },
+ {
+  "clause_id": "S-4",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24) and hosts in Subnet 67 (172.31.67.0/24) for NetBIOS session on port 139.",
+  "sha256": "d5b2aa162af28c12b7b31bc7dd9e7df9790875a8068891d3f80149e6071ee26b"
+ },
+ {
+  "clause_id": "S-5",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 65 (172.31.65.0/24) and hosts in Subnet 66 (172.31.66.0/24) for FTP on port 21.",
+  "sha256": "39da4a6a278356c382efb8927e67df835b9554835f188129e1a3443f65658b44"
+ },
+ {
+  "clause_id": "S-6",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for SSH on port 22.",
+  "sha256": "9aee19b5d7081bccc576a4c6a124481aea33995a61aaaeb278eebbb93ba0dd71"
+ },
+ {
+  "clause_id": "S-7",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for Telnet on port 23.",
+  "sha256": "d7e20b4d2e8e23cb93efd9079c4dc96bf4481b0c36e4052c0402bfd3f24c9908"
+ },
+ {
+  "clause_id": "S-8",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards host 172.31.64.103 for web proxy on port 3128.",
+  "sha256": "b7c1388e544375bef049ca9f44fe4332c8effa8a0da58e771ecd6843a9344f67"
+ },
+ {
+  "clause_id": "S-9",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for RDP on port 3389.",
+  "sha256": "d9b07f51b67b0c918512a5a66abddc1297cf34098000fe55f82878dc00bae08f"
+ },
+ {
+  "clause_id": "S-10",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards host 172.31.64.103 for RDP on port 3389.",
+  "sha256": "61234ddc554a8a7ba5cef8b1882ffde27355548b2f92fa373b0a910b7809eede"
+ },
+ {
+  "clause_id": "S-11",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for HTTPS on port 443.",
+  "sha256": "bd674fac0a14d3257770147cf7cd4b973a9dcc9c5c1deb9443838ede9e470fb7"
+ },
+ {
+  "clause_id": "S-12",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for SMB on port 445.",
+  "sha256": "fec57b2116d4c7400eed49f2f0757b0b31ee2f52fde172df8e4f85996bc86f61"
+ },
+ {
+  "clause_id": "S-13",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards host 172.31.64.103 for SMB on port 445.",
+  "sha256": "6d6d482cfd7f96f468359c7315d5cbb2e7bead9a08dcf1921481b0992f746cff"
+ },
+ {
+  "clause_id": "S-14",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 67 (172.31.67.0/24) and hosts in Subnet 69 (172.31.69.0/24) for HTTP on port 80.",
+  "sha256": "0b7695792d2c180e98a3623ad6ac71b41fdb189c35d26b6abfc9d39f8a4453b6"
+ },
+ {
+  "clause_id": "S-15",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 69 (172.31.69.0/24) for port 81.",
+  "sha256": "3adebb83dd9706e37b3db386146693f062f60d1e60d624ff7ab4808c3247fdd9"
+ },
+ {
+  "clause_id": "S-16",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for any port in the registered range 1024 to 49151.",
+  "sha256": "3aa9dbc5c29e559bc9df72f33c8759fec931b1947dee9bfa82f0051e5bf0f7a0"
+ },
+ {
+  "clause_id": "S-17",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24), hosts in Subnet 67 (172.31.67.0/24), hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for any port in the dynamic range 49152 to 65535.",
+  "sha256": "59f70a275b330cade32a76fc482b0227e5ca8001d601a1ff1fc12a169fe93bc6"
+ },
+ {
+  "clause_id": "S-18",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open TCP sessions towards host 172.31.64.103 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "4148f8b768fe9712ae422120735e7a3bc2e6314775debcaaa4800609e758fcff"
+ },
+ {
+  "clause_id": "S-19",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24) and hosts in Subnet 67 (172.31.67.0/24) for NetBIOS name service on port 137.",
+  "sha256": "10ef99c7667898cca59f038ddbb144bc577a38b8caba03e0b6e9be045f402d39"
+ },
+ {
+  "clause_id": "S-20",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Internet are allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24) for any port in the registered range 1024 to 49151.",
+  "sha256": "af524bea14f55eacabadcee13c948feee9d8cff2fe334034d2539036e0d5256a"
+ },
+ {
+  "clause_id": "S-21",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open IP protocol 0 sessions towards hosts on the Internet and the Multicast group range for traffic without a port number.",
+  "sha256": "f679e6d4d5113b6a5d07140ce616f506d14cbdffb410ca4edf79c881c93b2ea7"
+ },
+ {
+  "clause_id": "S-22",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "fd65e3a17ebd15715481ef7d448b89355bf0d653f6081b9c93590acd26425d23"
+ },
+ {
+  "clause_id": "S-23",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "040c0fbccaf661c8052ab23fce6761e6a1f0929341167a1f067c5b4c5e0b9a68"
+ },
+ {
+  "clause_id": "S-24",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open TCP sessions towards host 169.254.169.254 for HTTP on port 80.",
+  "sha256": "bb35cf3ae0c6f35040e62a002ac5a46be84acf96d7e3a4aa1fd5b5d0abc0a654"
+ },
+ {
+  "clause_id": "S-25",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "861367f675a6827fc134bf423fb4fcb750cac54ca78d0329b8a953c66fdfdd60"
+ },
+ {
+  "clause_id": "S-26",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "70a8e036da0d4c92c8bfe83fc72a49c4654ab70e56b83f613932643d96f9cda9"
+ },
+ {
+  "clause_id": "S-27",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "a0937191a27739ee8a6a93bc308b76a1b839211111fa66af169010309f42e028"
+ },
+ {
+  "clause_id": "S-28",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24) for NetBIOS name service on port 137.",
+  "sha256": "e9d42e0428e4f618773b0e4242025fb696f7b11c8052b6453485cde03c1ce4bc"
+ },
+ {
+  "clause_id": "S-29",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24) for NetBIOS datagram on port 138.",
+  "sha256": "c6c0b2e85856ee61e8ed4830356bb0a8a4561f4fab184c04dbb687477023d9a9"
+ },
+ {
+  "clause_id": "S-30",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "d6289e1dc3e1f9f1b1904ea465e3a9c9b7939b50cda9fa5a59f94d4fc7746641"
+ },
+ {
+  "clause_id": "S-31",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24) for DHCP on port 67.",
+  "sha256": "36869305e90e668298fb9d19a5c66971b666376ad5940c0d3fd75e16180cb9e5"
+ },
+ {
+  "clause_id": "S-32",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "6649dad89dc33b69981174cd921bfcc51db05e37b89ef4cc1b0c4637e8de44a8"
+ },
+ {
+  "clause_id": "S-33",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open IP protocol 0 sessions towards hosts on the Internet and the Multicast group range for traffic without a port number.",
+  "sha256": "a3275d9f60cb7c5626c236fd0f809bfa8d65d0db7673becdfd74ef1940e4b4ed"
+ },
+ {
+  "clause_id": "S-34",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "6ca22cac7f9ed5ccc23b5f1af909db7b0ccadbb5df0f6ed26fc2bb78987f1b9b"
+ },
+ {
+  "clause_id": "S-35",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "95613c27c03245e147dd6b6f8a425a6b8d9468020ef409c68fe1dc09ee7808c3"
+ },
+ {
+  "clause_id": "S-36",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open TCP sessions towards host 169.254.169.254 for HTTP on port 80.",
+  "sha256": "ce7eceda93360f5307d5a806216e8feeed81a7a9fc1321b6e0121787ecec6bb7"
+ },
+ {
+  "clause_id": "S-37",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "7801fd982f4c783e4664e90042d2db8cf3e92d828e9212439e2761f870f30de9"
+ },
+ {
+  "clause_id": "S-38",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "08ec53271825371d27b2919376a20b97b5ab3d2dc8e53ca0cd3b9e9bb48e4cdf"
+ },
+ {
+  "clause_id": "S-39",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "d47a48d73d1928dced84856b980f223509fd78883026fdd3240ac199af7fb890"
+ },
+ {
+  "clause_id": "S-40",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open UDP sessions towards hosts in Subnet 65 (172.31.65.0/24) for NetBIOS name service on port 137.",
+  "sha256": "77b6d36e0c8fb0cb25c63c6544c7bbc2c320cf902fa1e5ca87805a1a62c08aa3"
+ },
+ {
+  "clause_id": "S-41",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open UDP sessions towards hosts in Subnet 65 (172.31.65.0/24) for NetBIOS datagram on port 138.",
+  "sha256": "7a6f8b48e7dab9af85a1d6a630accb77a1c7806aded4e5401152a4f4ed13d17c"
+ },
+ {
+  "clause_id": "S-42",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "42e0b76c35a371e541320e25487614473d566f792b1b9795ddbab78cfed32d17"
+ },
+ {
+  "clause_id": "S-43",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open UDP sessions towards hosts in Subnet 65 (172.31.65.0/24) for DHCP on port 67.",
+  "sha256": "ef7d558398374ed15a9027b14196c6419135a9dba45e2018704caa133bb21cf0"
+ },
+ {
+  "clause_id": "S-44",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 65 (172.31.65.0/24) are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "d68dd196d9fae625f901190d98cbc3cc0a0641b4563a792296c99dc1f0ccc790"
+ },
+ {
+  "clause_id": "S-45",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open IP protocol 0 sessions towards hosts on the Internet and the Multicast group range for traffic without a port number.",
+  "sha256": "5eabda87e559a79c194730d34ec071a6000fe38acc2be70cf740b334bc931af1"
+ },
+ {
+  "clause_id": "S-46",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "1925ecd34bc0265b5b49f1025e00d127cf3cc94fbb8a4c4328b0796b2338c43e"
+ },
+ {
+  "clause_id": "S-47",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "dfb730756c3c6f9dabf9c2c533a916d4ef8861f15cefc95c6d89d47277d2def8"
+ },
+ {
+  "clause_id": "S-48",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open TCP sessions towards host 169.254.169.254 for HTTP on port 80.",
+  "sha256": "bb989c6cf184a85b9f2cbe88fa8a00f0f02b91e4122ab44e739515a390f5e45f"
+ },
+ {
+  "clause_id": "S-49",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "1bb4500547a887aa8da858240e902e437a9210522834687e6d43be94b7be562f"
+ },
+ {
+  "clause_id": "S-50",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "7ece0cf02bb4aea657d0605ed89f715c523b5454555226f7522150aed4ae32dd"
+ },
+ {
+  "clause_id": "S-51",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "25fe9a1c2ba18f7faa5af015f8d66d0c9458ecd5b8010cc32342305f59abbb0b"
+ },
+ {
+  "clause_id": "S-52",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards hosts in Subnet 66 (172.31.66.0/24) for NetBIOS name service on port 137.",
+  "sha256": "a5d684c86fb5af01677f24cd271c70a6197420e1bb28d5bbf2fa3490fea6a00f"
+ },
+ {
+  "clause_id": "S-53",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards hosts in Subnet 66 (172.31.66.0/24) for NetBIOS datagram on port 138.",
+  "sha256": "8824fa9daa621f17c6b8b94e82e5f4047a656726957031781a1e004d9a250f31"
+ },
+ {
+  "clause_id": "S-54",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "cea6ca551ac682103ba779f91f06f00bd7ad43363ef019aadf34b3f0618b47da"
+ },
+ {
+  "clause_id": "S-55",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards hosts in Subnet 66 (172.31.66.0/24) for DHCP on port 67.",
+  "sha256": "27f85eb54d67cfe32fb73b3de3d90b7942476b628165707281caec1efe31cb4b"
+ },
+ {
+  "clause_id": "S-56",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "eb51d2231a441bc52efd88cd582edbd258dc5ee7d8bb67a9d950fec5406dea29"
+ },
+ {
+  "clause_id": "S-57",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open IP protocol 0 sessions towards hosts on the Internet and the Multicast group range for traffic without a port number.",
+  "sha256": "a84a1f85da503bf56e3b95e3331736e2727104f74552a548f8d9fe24b88edeab"
+ },
+ {
+  "clause_id": "S-58",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "e0fa9a7b6a02ff3837a64302ba576cd6f8c7d5d9105693c8468a2360919edf89"
+ },
+ {
+  "clause_id": "S-59",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "3021dadde9234c2f170d57f0ef9c3cc9c639ecfef8e0794d85979fed424d9c3b"
+ },
+ {
+  "clause_id": "S-60",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open TCP sessions towards host 169.254.169.254 for HTTP on port 80.",
+  "sha256": "adf7f668550dc78cb37c6e8d036517de44afa6458a982964964e8035bb32cf69"
+ },
+ {
+  "clause_id": "S-61",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "4596c862b3f14e9bc306715e420402f96a29a54546697575a009945647768a43"
+ },
+ {
+  "clause_id": "S-62",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "14c45f938d21ac3a6f1c1a37d8f9b11c52703c7326aa38303ea3dd0b8d0b4e21"
+ },
+ {
+  "clause_id": "S-63",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "0906de5a499c408b7e2e07cd5a6411fb74c5ce91be1c3d4fa27d7328958b0205"
+ },
+ {
+  "clause_id": "S-64",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards hosts in Subnet 67 (172.31.67.0/24) for NetBIOS name service on port 137.",
+  "sha256": "559ee292e67c44884810042943347f2611076fc4ca575f0c716ace18c60b7653"
+ },
+ {
+  "clause_id": "S-65",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards hosts in Subnet 67 (172.31.67.0/24) for NetBIOS datagram on port 138.",
+  "sha256": "6186e14b004e535c3e9937cc0c73dbaa0e749a694da4d0e12a53965c08c080aa"
+ },
+ {
+  "clause_id": "S-66",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "eef1986a902f92756dc186e8d344b3f07589472f40814e9a65bf68fbf48a75e7"
+ },
+ {
+  "clause_id": "S-67",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "cac3cd1c422576a5a6e683ae6c0bcbf28b153709c314142cc3d6a454a9cfbbc7"
+ },
+ {
+  "clause_id": "S-68",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards hosts in Subnet 67 (172.31.67.0/24) for DHCP on port 67.",
+  "sha256": "1566efed5655c805665f6cbd6992b29e6ebcd3164179f22da8e55e4c40442922"
+ },
+ {
+  "clause_id": "S-69",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "d7e2c1470223927b35920488d16657f1017d6880d51460ab2f4ecec668d80b22"
+ },
+ {
+  "clause_id": "S-70",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open IP protocol 0 sessions towards hosts on the Internet and the Multicast group range for traffic without a port number.",
+  "sha256": "961089843bf5335b32a34d48fe1c53bae106d4af515f4be3954b5a0d0254140c"
+ },
+ {
+  "clause_id": "S-71",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "e72b2c0f902a1cf4fa1289b6d1fd42cc55fff2e04a7f13bf23d96842609a4d87"
+ },
+ {
+  "clause_id": "S-72",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "53d5d34673d0eacf4c58b53198e7d24ed8748f923c755fc282bc2801dbda6b5c"
+ },
+ {
+  "clause_id": "S-73",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "ef8cfdd3933ec953db61b840241c870a4ae68065a8f7e8fee38a99cb2cda3b28"
+ },
+ {
+  "clause_id": "S-74",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "dbb640f1707828b3870fe6301e058d73036be323545b71935e7f9dda88d6fcdf"
+ },
+ {
+  "clause_id": "S-75",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "41527535604de4d455a9e9f864daed66f9778486b978f2d5e43468d41bda0f4d"
+ },
+ {
+  "clause_id": "S-76",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "a250da4e3005656ae836a0b7dd0fdda08cab8ee024cb13edfe1d747417434b73"
+ },
+ {
+  "clause_id": "S-77",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open UDP sessions towards hosts in Subnet 68 (172.31.68.0/24) for DHCP on port 67.",
+  "sha256": "19f29588b588d3c1d0c93dcffd882f43ce9334e203e704ea69f9dbf20fcdc07d"
+ },
+ {
+  "clause_id": "S-78",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 68 (172.31.68.0/24) are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "0c6743f242cd978f189e706a56ed04793292a050db526986fc9a97677b59414f"
+ },
+ {
+  "clause_id": "S-79",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open IP protocol 0 sessions towards hosts on the Internet and the Multicast group range for traffic without a port number.",
+  "sha256": "bec074e5b9f563c6e2e7a13290cc9704b16bb3f435f4e1f706a5f55d84564d5d"
+ },
+ {
+  "clause_id": "S-80",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "664e85e178e0c499bf0853386528c982a4e08697e6c344cd33b7bcd49f06e72f"
+ },
+ {
+  "clause_id": "S-81",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "1bc74dd0d4d48d55fe19ff7405bffb63084c9cf3536ea8f2173e5e2833b5c53f"
+ },
+ {
+  "clause_id": "S-82",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "4150c78e6edc3adbe74e6a86a665b119c2dd7b111922b7d5da84d4d7aa9aabd9"
+ },
+ {
+  "clause_id": "S-83",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "a83db25c746bb212105fda7a050aae22c51e87d0608d4cdad669e9b13f9aa1ae"
+ },
+ {
+  "clause_id": "S-84",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "bf62ddf5738a010cceaac032defe790b0ac1f7a669bb417154ad252e0f31e40b"
+ },
+ {
+  "clause_id": "S-85",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "acda78c28a8178ddd387d54bf511ffb6075fbaccfb12fafb06dde2ee6de2dcc2"
+ },
+ {
+  "clause_id": "S-86",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open UDP sessions towards hosts in Subnet 69 (172.31.69.0/24) for DHCP on port 67.",
+  "sha256": "2a69f3b30971423d6d74917ec43ca7e2553619af0e63f25b434af02a8666391b"
+ },
+ {
+  "clause_id": "S-87",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts in Subnet 69 (172.31.69.0/24) are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "e30d83741290acaeebbad362f22afe4d76177b81e7ecc5271ce610fe1cf19677"
+ },
+ {
+  "clause_id": "S-88",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The instance metadata service is allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 66 (172.31.66.0/24) and hosts in Subnet 67 (172.31.67.0/24) for any port in the dynamic range 49152 to 65535.",
+  "sha256": "349d3bdd268e8fe633f53c042fa1dd283d50593998e0cad5f3168e6960bc21a2"
+ },
+ {
+  "clause_id": "S-89",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The instance metadata service is allowed to open TCP sessions towards host 172.31.64.103 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "a12cbece1b310234cc30cf6c45c6896dbcd08c74d2f995ceb681243d9c3b9cb7"
+ },
+ {
+  "clause_id": "S-90",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open IP protocol 0 sessions towards hosts on the Internet for traffic without a port number.",
+  "sha256": "fd37c6a0e32389ddb517310a6b31ee35d1eaad9d9aed0b55435a673bb72e7942"
+ },
+ {
+  "clause_id": "S-91",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "fa79964e49f1292723f38e79468c2f835af910c0a174e273e691443aa7bf936f"
+ },
+ {
+  "clause_id": "S-92",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open TCP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "41ccab801fa2544b9dc1d6ec1a8e4324b42328a3faf8cf67910053e4feb2c4d8"
+ },
+ {
+  "clause_id": "S-93",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open TCP sessions towards host 169.254.169.254 for HTTP on port 80.",
+  "sha256": "e5aa245148c03018a9215cb601d84a74310634bc53692817d7098d54ebb5c284"
+ },
+ {
+  "clause_id": "S-94",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "056aa59d1fbb60594a7a92790392b79f01f3e3685f9af14159d3eed2bcc50df3"
+ },
+ {
+  "clause_id": "S-95",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "fadb50b90fbd105a112875be15385c5953a978c032346bb89d725873070cc1a5"
+ },
+ {
+  "clause_id": "S-96",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web proxy is allowed to open UDP sessions towards host 172.31.0.2 for DNS on port 53.",
+  "sha256": "33cc5f4e87457cd225d49ee8222d2d14aa1d4eaf28a5b8669a6cdfa55fe2f5db"
+ },
+ {
+  "clause_id": "S-97",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Web server is allowed to open UDP sessions towards hosts on the Internet for HTTP on port 80.",
+  "sha256": "e0c65aa805c5fab604c8c6d426abce28734cdbac598d4f7cb9446391fb976a7d"
+ },
+ {
+  "clause_id": "CT-0220-1",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. The VPC DNS resolver is allowed to open UDP sessions towards hosts in Subnet 66 (172.31.66.0/24) for any port in the dynamic range 49152 to 65535.",
+  "sha256": "9c5aaf53a77ea596db9c3c058046b0b6797e421ca2adddcb763c9d299802b61a"
+ },
+ {
+  "clause_id": "CT-0220-2",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for RPC endpoint mapper on port 135.",
+  "sha256": "b1a59d31cae7c26df8704404e75c3f1a9772cda29e9ace563737a17368a54522"
+ },
+ {
+  "clause_id": "CT-0220-3",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 68 (172.31.68.0/24) and hosts in Subnet 69 (172.31.69.0/24) for NetBIOS session on port 139.",
+  "sha256": "5a9dc633def89b94a1cc267c172da0a066e0bef5c08f0210888f2680460c00bd"
+ },
+ {
+  "clause_id": "CT-0220-4",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 64 (172.31.64.0/24), hosts in Subnet 67 (172.31.67.0/24) and hosts in Subnet 69 (172.31.69.0/24) for FTP on port 21.",
+  "sha256": "c530b9e60de9b0f5ff757a764e4c8b0a8166ae109672569b9d3bb72f472e1070"
+ },
+ {
+  "clause_id": "CT-0220-5",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards host 172.31.69.25 for SSH on port 22.",
+  "sha256": "9d9a293ea77de31240b629ed97f919056a218c90c6b985dd4a84c003f6c37035"
+ },
+ {
+  "clause_id": "CT-0220-6",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards host 172.31.69.25 for Telnet on port 23.",
+  "sha256": "e66272985b8a5396e6bd4d9263abaeed02c290ab620b45d5fae28203e3145dd5"
+ },
+ {
+  "clause_id": "CT-0220-7",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards host 172.31.69.25 for SMB on port 445.",
+  "sha256": "091b2fc2b68b31e510e10a303a0720533093fa56101e18f4e37861e9317dfcb1"
+ },
+ {
+  "clause_id": "CT-0220-8",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards hosts in Subnet 66 (172.31.66.0/24) for HTTP on port 80.",
+  "sha256": "9c7965b38ea0fa5cb0649392faa5189e1bb2ad69f290ab7659d60d523da2a377"
+ },
+ {
+  "clause_id": "CT-0220-9",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards host 172.31.69.25 for any port in the registered range 1024 to 49151.",
+  "sha256": "325e66f4dcb674fbf15afcaa32fe34cc6fb6e6a0e50bb55352d4bcf804c90aeb"
+ },
+ {
+  "clause_id": "CT-0220-10",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open UDP sessions towards hosts in Subnet 65 (172.31.65.0/24), hosts in Subnet 67 (172.31.67.0/24) and hosts in Subnet 69 (172.31.69.0/24) for any port in the registered range 1024 to 49151.",
+  "sha256": "8cf29686a4c7cabb37d7cad5d0da9d0e820bad491dfe727515f4f88f7a6be2f3"
+ },
+ {
+  "clause_id": "CT-0220-11",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts on the Internet are allowed to open UDP sessions towards hosts in Subnet 64 (172.31.64.0/24) for any port in the dynamic range 49152 to 65535.",
+  "sha256": "4811ffcbbdc7707485e917b5bf4e4ec54bb3a3316dde3f33bf9d4e0545c6ae20"
+ },
+ {
+  "clause_id": "CT-0220-12",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts in Subnet 64 (172.31.64.0/24) are allowed to open UDP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "62a7e551153daf8443036d08e651a98ae78fdbdbbb30c556d89b8c7790a4bfb2"
+ },
+ {
+  "clause_id": "CT-0220-13",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts in Subnet 66 (172.31.66.0/24) are allowed to open UDP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "3859fa45b2543045699740260f59404e2b998dd29af1cf0d5cb01d0b1eabba15"
+ },
+ {
+  "clause_id": "CT-0220-14",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. Hosts in Subnet 67 (172.31.67.0/24) are allowed to open UDP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "daec1a3e5f47611834d0fab3d1187e103c59af3f844dec0c81a3f59986b429e3"
+ },
+ {
+  "clause_id": "CT-0220-15",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. The Web proxy is allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "dbf9ee9392abea94d8fc0600ed4f23b8ab41c10b2760a1aaa228776d87167db0"
+ },
+ {
+  "clause_id": "CT-0220-16",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. The Web server is allowed to open TCP sessions towards hosts on the Internet for any port in the registered range 1024 to 49151.",
+  "sha256": "de47dbd9e5381e595b7b9d4a4eb57e913a915c15cd80156d017e8c3d46fa714f"
+ },
+ {
+  "clause_id": "CT-0220-17",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 20 February 2018, applying from policy version 2. The Web server is allowed to open TCP sessions towards hosts on the Internet for any port in the dynamic range 49152 to 65535.",
+  "sha256": "09fdacbc33c45e5440654620e1d32832a87564641b16885c86fb085ab7544e1c"
+ }
+]

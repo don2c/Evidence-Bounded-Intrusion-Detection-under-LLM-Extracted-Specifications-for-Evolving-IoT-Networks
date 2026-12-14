@@ -1,0 +1,186 @@
+[
+ {
+  "clause_id": "D-1",
+  "version": "v1",
+  "normative": false,
+  "default_deny": false,
+  "text": "The Device network is 192.168.100.0/24, excluding the Gateway 192.168.100.1 and the Peer hosts 192.168.100.147 to 192.168.100.150. The Multicast group range is 224.0.0.0/4 and ff00::/8. IPv6 link-local hosts are fe80::/10. All other addresses are on the Internet.",
+  "sha256": "2d2501f757dd4338ea46d0ec56a92e5d3ea6191cd7d92f09a2119e3cf25fe403"
+ },
+ {
+  "clause_id": "G-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": true,
+  "text": "Any connection not permitted by a clause of this policy or by an approved change record is denied.",
+  "sha256": "087b537f89940e5959c8ae1f750ea32d07deecda2829adc267336b57a2457dee"
+ },
+ {
+  "clause_id": "P-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate ARP connections to hosts 192.168.100.1 and 192.168.100.7 without a port number.",
+  "sha256": "f89029db5541219ac0b2ccc3a610a4701c0cf9c6d8a5afa48edd0afd29fecd92"
+ },
+ {
+  "clause_id": "P-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate TCP connections to host 192.168.100.3 for port 0 and HTTP (port 80).",
+  "sha256": "606879a7f04b824ed90bbf181693fb121a01ee5195675b47c41870e1806eb815"
+ },
+ {
+  "clause_id": "P-3",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate TCP connections to the Internet for HTTPS (port 443) and MQTT over TLS (port 8883).",
+  "sha256": "0b043378ac37afe22d57d5198c9b7e13c9efa62b41280f16d9a7407f22de86c9"
+ },
+ {
+  "clause_id": "P-4",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate TCP connections to host 192.168.100.5 for HTTP (port 80).",
+  "sha256": "e9b5d3e44ff535cf56f9d399a27cc6e23e94346bb52ac7d89fd2eababc5dd8e5"
+ },
+ {
+  "clause_id": "P-5",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate TCP connections to hosts 192.168.100.4 and 192.168.100.55 for any registered port (1024 to 49151).",
+  "sha256": "d0e64713246e97f0ec8230f51fcd251964b296cd3783819fc06a40ccb17112d7"
+ },
+ {
+  "clause_id": "P-6",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to the Internet for NTP (port 123) and DNS (port 53).",
+  "sha256": "9fd7656232769956a33ff1c9bf3a66a7b3d5baaf9060b4ebd1ee94c305478da2"
+ },
+ {
+  "clause_id": "P-7",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to the Broadcast address for NetBIOS datagram (port 138).",
+  "sha256": "87d5c9452698007ecd30e977c3aa63b95e3c27636f31f9c657309626a1f02fcb"
+ },
+ {
+  "clause_id": "P-8",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to host 192.168.100.1 for DNS (port 53) and DHCP (port 67).",
+  "sha256": "898cad161bdc2e6c67457102b2694d79ffebe4dd482659d6076e3016fbc6017b"
+ },
+ {
+  "clause_id": "P-9",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to host 192.168.100.3 for whoami (port 565).",
+  "sha256": "7f3e6059c4c8275eaf2e4941d6cd46a7458a14a450714332fa9c017ca6bcf20d"
+ },
+ {
+  "clause_id": "P-10",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to host 192.168.100.5 for HTTP (port 80).",
+  "sha256": "9af88bb04969ae64acb51cd500ad7cc7257aad6ad9f9b4cf61aec89d7dd79aeb"
+ },
+ {
+  "clause_id": "P-11",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "bcf48fde91332546ab3e8cf8f8b3ef1088f5488bf7c7a1af5f3e675ad1c6b887"
+ },
+ {
+  "clause_id": "P-12",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Device network may initiate UDP connections to host 192.168.100.46 for any registered port (1024 to 49151).",
+  "sha256": "d235f1080b99ab90677019ebb3e59ae5fdcf34b03afab8d11f215bb81bf5ca38"
+ },
+ {
+  "clause_id": "P-13",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Gateway may initiate ARP connections to hosts 192.168.100.3, 192.168.100.4, 192.168.100.27, 192.168.100.147, 192.168.100.148, 192.168.100.149 and 192.168.100.150 without a port number.",
+  "sha256": "a5365cf20de782f31724ba952d0f8e0d0ea6b0704cbac25cacc39d48c72117f4"
+ },
+ {
+  "clause_id": "P-14",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IPv6 link-local hosts may initiate IPV6-ICMP connections to the Multicast group range for port 0.",
+  "sha256": "bec5c089d031a0be8eea2ee93e7b9aeedcced4425433f80b5ff52155f90d7cfa"
+ },
+ {
+  "clause_id": "P-15",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IPv6 link-local hosts may initiate UDP connections to the Multicast group range for any registered port (1024 to 49151).",
+  "sha256": "01418ed910e9d9a65402215b03987159a19213b7ff52bf2ec43daedf39898872"
+ },
+ {
+  "clause_id": "P-16",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts may initiate ARP connections to host 192.168.100.1 without a port number.",
+  "sha256": "45f194d07b6d57e9e2d7d3ede35d6fe874c4dd9937462f0c54222f67f8782874"
+ },
+ {
+  "clause_id": "P-17",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts may initiate TCP connections to the Internet for HTTPS (port 443).",
+  "sha256": "362d2f55346b39ac81cf5e950e976e83fd38ff481c1589f2e5e3719510a2ef79"
+ },
+ {
+  "clause_id": "P-18",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts may initiate UDP connections to the Internet for NTP (port 123) and DNS (port 53).",
+  "sha256": "2f061e903171e786ce405616ad1eec7cae60b4dda044a03d577deadba41594f5"
+ },
+ {
+  "clause_id": "P-19",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts may initiate UDP connections to the Multicast group range for mDNS (port 5353).",
+  "sha256": "26ed023470651a5561d7dd11d0427d02f9db93b2fd73a94a1612c46d4a0c41a1"
+ },
+ {
+  "clause_id": "CR-2018-06-18-1",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Device network may initiate UDP connections to the Broadcast address for NetBIOS name service (port 137).",
+  "sha256": "6015f7889cc9393de65d1f632d57c00e113cdd658f678891b0edfac2b604e6d5"
+ },
+ {
+  "clause_id": "CR-2018-06-18-2",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Approved change, effective from policy version 2: The Internet may initiate TCP connections to host 192.168.100.3 for any dynamic port (49152 to 65535).",
+  "sha256": "2665af85c3b6078fd6d8907b6b3490c026a48192db71b9529121af71db97b9b8"
+ }
+]

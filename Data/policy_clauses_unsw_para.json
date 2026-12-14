@@ -1,0 +1,436 @@
+[
+ {
+  "clause_id": "A-1",
+  "version": "v1",
+  "normative": false,
+  "text": "Address plan: Client network 59.166.0.0/24; Server network 149.171.126.0/24; External Peer network 175.45.176.0/24; Infrastructure segment 10.40.0.0/16 and 192.168.241.0/24; Multicast group range 224.0.0.0/24.",
+  "sha256": "51d7a9ae17beb8ba653aa1943ccacd89759b59403c7867beeb69e4cbe2b0a79f"
+ },
+ {
+  "clause_id": "A-2",
+  "version": "v1",
+  "normative": true,
+  "text": "Traffic that no section of this standard or approved change ticket allows is blocked.",
+  "sha256": "aa45b9bccc809cac2e5126380966abe42c8154b4f37b8c14467220cff66d9ffc"
+ },
+ {
+  "clause_id": "S-1",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open UDP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for name resolution (DNS).",
+  "sha256": "a84946d319c179f5330c184e99d748accf4ec9b10f4a61d7c880263ef3c06e2b"
+ },
+ {
+  "clause_id": "S-2",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for FTP control sessions.",
+  "sha256": "d2a904819b45278d58a51a5baa9bcbc47cc654c48d174df841e894a40af6327c"
+ },
+ {
+  "clause_id": "S-3",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for FTP data transfers.",
+  "sha256": "17b619dfd19125c8b04659f379f5fa35eee8ddeb802e2bebef7720ea44863c68"
+ },
+ {
+  "clause_id": "S-4",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for web traffic (HTTP).",
+  "sha256": "79d7a76e083cfd970c8a22f97c6bed907a214056732c6b456530e0a6e4474787"
+ },
+ {
+  "clause_id": "S-5",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open UDP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for RPC portmapper on port 111.",
+  "sha256": "ac59d4dfbf36ff1725a3946dd74a3c0e1185c47ecac84519b982577f6378a2f0"
+ },
+ {
+  "clause_id": "S-6",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for IMAP on port 143.",
+  "sha256": "c6ba01776235fc460c67bb66aa839e93519322f1de3e5fbeb7c80c067291eea7"
+ },
+ {
+  "clause_id": "S-7",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for FTP on port 21.",
+  "sha256": "60d7ba5dd2d19eeebec2051d8afefd9c28a4e2df5d327f4f95ce1598000e98bb"
+ },
+ {
+  "clause_id": "S-8",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for SSH on port 22.",
+  "sha256": "965122f9ccd87a0a98ec035fe7057dc0731f46e932480d1336107dae34fbf480"
+ },
+ {
+  "clause_id": "S-9",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for SMTP on port 25.",
+  "sha256": "7c0526ce5db929c85c6e0894a5866c4393e410db252e3299ea6b7503b2419775"
+ },
+ {
+  "clause_id": "S-10",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open UDP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for DNS on port 53.",
+  "sha256": "32314ca110be75c7c750e507723c00c84064ea0e3c51373b1bb7c3aeb273038a"
+ },
+ {
+  "clause_id": "S-11",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for HTTP on port 80.",
+  "sha256": "707c43838fb74d38c9ff0b72295299616a9857ad1fd462fdf4388002039d3fc3"
+ },
+ {
+  "clause_id": "S-12",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for any port in the registered range 1024 to 49151.",
+  "sha256": "63e89699ff83d858862540678576e37d6bac0bfd09db83765d2e6b6bfb3e5b5d"
+ },
+ {
+  "clause_id": "S-13",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open UDP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for any port in the registered range 1024 to 49151.",
+  "sha256": "94e356aad9ced089f712a3eb61f4ca6c17f4637fecc9dd218a114014836c5711"
+ },
+ {
+  "clause_id": "S-14",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "5ab796e7ede9f145f77ff20c0cb5bbac6f0ed4f972e9ebf7d22389f4d41d9330"
+ },
+ {
+  "clause_id": "S-15",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open UDP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "d3cc3fd8cced93bd99975264ec8dba3cc95bef98a3457fde42db3246705c3423"
+ },
+ {
+  "clause_id": "S-16",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for mail submission (SMTP).",
+  "sha256": "038effb80d030f2597a6ef4647c76b1308736eea05c06f4e0f3bf4ecfbbf6a75"
+ },
+ {
+  "clause_id": "S-17",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Client network are allowed to open TCP sessions towards servers 149.171.126.0, 149.171.126.1, 149.171.126.2, 149.171.126.3, 149.171.126.4, 149.171.126.5, 149.171.126.6, 149.171.126.7, 149.171.126.8 and 149.171.126.9 for secure shell (SSH).",
+  "sha256": "6c1fd54e0cece36cc54d33c5b7ca17e21e8c99804545d3f61dd3aa7d7373ff9f"
+ },
+ {
+  "clause_id": "S-18",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards server 149.171.126.18 for PPTP on port 1723.",
+  "sha256": "5af977ad179d3bcda876dae694bcb5589a7fec2909bcf0b9c6ad107735cff6bf"
+ },
+ {
+  "clause_id": "S-19",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.11, 149.171.126.12, 149.171.126.13, 149.171.126.14, 149.171.126.15 and 149.171.126.17 for BGP on port 179.",
+  "sha256": "22f10fff24f8156bb09af39c18ea9d4ad6dfa400f83c4474d0433c6dbd90db02"
+ },
+ {
+  "clause_id": "S-20",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards server 149.171.126.12 for MySQL on port 3306.",
+  "sha256": "c028be548ade0c9de61be1a6111ff645c22f0c1bbcc9da155a0de1bd5e3e7bcc"
+ },
+ {
+  "clause_id": "S-21",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.11 and 149.171.126.14 for SMB on port 445.",
+  "sha256": "db9b47c0507d548862b67b11029675bc31539b8bf0c85f3972123eac296c86c9"
+ },
+ {
+  "clause_id": "S-22",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open UDP sessions towards servers 149.171.126.11, 149.171.126.12, 149.171.126.13 and 149.171.126.17 for syslog on port 514.",
+  "sha256": "d1dcbf2bcf726e20171e83de6b82045e0fb9c6bfe1dbf3dce353440fab352e2c"
+ },
+ {
+  "clause_id": "S-23",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open UDP sessions towards servers 149.171.126.10, 149.171.126.12, 149.171.126.13, 149.171.126.15 and 149.171.126.18 for RIP on port 520.",
+  "sha256": "023bb30446c88eeb63a6d00d87d03e584a3b459ffc7d210f77bba6ad3c235439"
+ },
+ {
+  "clause_id": "S-24",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.12, 149.171.126.14 and 149.171.126.15 for HTTP on port 80.",
+  "sha256": "2a7f39b693a55769d31a6e6b294315f72f389a76b74a37120d398ebfc9bf4ac1"
+ },
+ {
+  "clause_id": "S-25",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards server 149.171.126.17 for AJP on port 8009.",
+  "sha256": "59d44f24f4e2286a13bf8aed1af9df6612c9d998d0bff57ee4dd0d54d5d7b161"
+ },
+ {
+  "clause_id": "S-26",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards server 149.171.126.17 for HTTP management on port 8089.",
+  "sha256": "90fc1b9c548622cf9102523204b9841361315dada1c488cfa0168298c03cf839"
+ },
+ {
+  "clause_id": "S-27",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards server 149.171.126.19 for iSCSI on port 860.",
+  "sha256": "ad69964ecc462c1779244c116c2da56e7f2f19fae3bac6f13f79916589d6d93b"
+ },
+ {
+  "clause_id": "S-28",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.16 and 149.171.126.17 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "99ae577499d33d93a3005c2acd5ca8f7cdd35a202b0bad4bb40045a705cde6ea"
+ },
+ {
+  "clause_id": "S-29",
+  "version": "v1",
+  "normative": true,
+  "text": "Devices in the Infrastructure segment are allowed to open ARP sessions towards devices in the Infrastructure segment for port 0.",
+  "sha256": "2d3e78af32deebd8bec52ae828d1289e9e4ad6ed0060b38c2207fbd2e55a02da"
+ },
+ {
+  "clause_id": "S-30",
+  "version": "v1",
+  "normative": true,
+  "text": "Devices in the Infrastructure segment are allowed to open OSPF sessions towards the Multicast group range for port 0.",
+  "sha256": "648c9fbec2ceaa026ff24ce4e3cf7b67d7921e8cf3080f7ed080b1d2db70f605"
+ },
+ {
+  "clause_id": "S-31",
+  "version": "v1",
+  "normative": true,
+  "text": "Devices in the Infrastructure segment are allowed to open ICMP sessions towards devices in the Infrastructure segment for any port in the dynamic range 49152 to 65535.",
+  "sha256": "7866d0baf8eabd2fd6b05bdfe2ef96cfed8bb8d6b7ffda335015e0ca252e2fa0"
+ },
+ {
+  "clause_id": "S-32",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Server network are allowed to open UDP sessions towards hosts on the External Peer network for name resolution (DNS).",
+  "sha256": "692e706302ade0306e33dbd1abccbff48e14cc3d2e550ca0a848e9ad56490bf8"
+ },
+ {
+  "clause_id": "S-33",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Server network are allowed to open UDP sessions towards hosts on the External Peer network for IAX2 on port 4569.",
+  "sha256": "1c2eb1dc6558c142b58d1ecc76a081565018a19396e6336e3ba245e6698ae8c7"
+ },
+ {
+  "clause_id": "S-34",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Server network are allowed to open TCP sessions towards hosts on the Client network for any port in the registered range 1024 to 49151.",
+  "sha256": "32c2a343e1b1a4394a4ab8672a142285115966c012afa4fff547d7ca060a6afb"
+ },
+ {
+  "clause_id": "S-35",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Server network are allowed to open UDP sessions towards hosts on the Client network for any port in the registered range 1024 to 49151.",
+  "sha256": "e6447e8bc0364f48bf039936e9dabb7bbca86c832de71f723a68deff6c8e6433"
+ },
+ {
+  "clause_id": "S-36",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Server network are allowed to open TCP sessions towards hosts on the Client network for any port in the dynamic range 49152 to 65535.",
+  "sha256": "94e4c184ad506b875942b30501a81b2b38d8bce9326b455a28dc7808f775a721"
+ },
+ {
+  "clause_id": "S-37",
+  "version": "v1",
+  "normative": true,
+  "text": "Hosts on the Server network are allowed to open UDP sessions towards hosts on the Client network for any port in the dynamic range 49152 to 65535.",
+  "sha256": "3561c66d78538d48b333bb6b9e27b788632ec2e396f11a91e74df883edec4e99"
+ },
+ {
+  "clause_id": "CT-0218-1",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.11, 149.171.126.12, 149.171.126.13, 149.171.126.15, 149.171.126.16, 149.171.126.17, 149.171.126.18 and 149.171.126.19 for FTP control sessions.",
+  "sha256": "90b9afe7bb540ac1337a515494b826d0f6c93aa47ccf40c045f8ddbe5b701831"
+ },
+ {
+  "clause_id": "CT-0218-2",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.11, 149.171.126.13, 149.171.126.14, 149.171.126.15, 149.171.126.16, 149.171.126.17, 149.171.126.18 and 149.171.126.19 for web traffic (HTTP).",
+  "sha256": "8b8f701c9f6f7293ac053c378c7b16758b463581170c56631bdea012f4207bab"
+ },
+ {
+  "clause_id": "CT-0218-3",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open IGMP sessions towards the Multicast group range for port 0.",
+  "sha256": "267fd3a10ca5e84368fb76c99196bcfafad5252bb7e3a54502e3b68fdb056ddc"
+ },
+ {
+  "clause_id": "CT-0218-4",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.11, 149.171.126.12, 149.171.126.13, 149.171.126.14, 149.171.126.16, 149.171.126.18 and 149.171.126.19 for MS-RPC on port 135.",
+  "sha256": "1fd3cb1915ba11259641a7934dcafc2af858f35d56eee5839630b9978db5f811"
+ },
+ {
+  "clause_id": "CT-0218-5",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.11, 149.171.126.12, 149.171.126.14, 149.171.126.15, 149.171.126.17 and 149.171.126.19 for PPTP on port 1723.",
+  "sha256": "ed19b61560dfe2f10fe2d7885453331a042e9596922f44c7fcf04357bf3534b8"
+ },
+ {
+  "clause_id": "CT-0218-6",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.16, 149.171.126.18 and 149.171.126.19 for BGP on port 179.",
+  "sha256": "a416e5e936c8f0562074745a8ad783726387f13cac7dcca4cb2002ca9b9493e0"
+ },
+ {
+  "clause_id": "CT-0218-7",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.15 and 149.171.126.18 for iSCSI on port 3260.",
+  "sha256": "d2ea18f0d1e93e6d294ed6d8284dea7448a1d8702c5557361e74b2b26f104b49"
+ },
+ {
+  "clause_id": "CT-0218-8",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.11, 149.171.126.13, 149.171.126.14, 149.171.126.17 and 149.171.126.18 for MySQL on port 3306.",
+  "sha256": "1c7e1cb76db46b68e14a06eb87ec24668e07afbbac6888a0f930933a9ea4d7db"
+ },
+ {
+  "clause_id": "CT-0218-9",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.12, 149.171.126.13, 149.171.126.15, 149.171.126.16, 149.171.126.17, 149.171.126.18 and 149.171.126.19 for SMB on port 445.",
+  "sha256": "f90b3a65d8d4437ceaeff85d50dbb20fa8d3d617522ff79fecda375a30b5f4f4"
+ },
+ {
+  "clause_id": "CT-0218-10",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open UDP sessions towards servers 149.171.126.10, 149.171.126.14, 149.171.126.15, 149.171.126.16, 149.171.126.18 and 149.171.126.19 for syslog on port 514.",
+  "sha256": "73997f16fdb588a9118a395e451e7b4694d8b4929d0517dc6696c62527e41711"
+ },
+ {
+  "clause_id": "CT-0218-11",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open UDP sessions towards servers 149.171.126.11, 149.171.126.14, 149.171.126.16, 149.171.126.17 and 149.171.126.19 for RIP on port 520.",
+  "sha256": "0e15aaf7a58a0590dac41a893b492423425106d4b1826c3f09d2f238d672c774"
+ },
+ {
+  "clause_id": "CT-0218-12",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.10, 149.171.126.16, 149.171.126.17 and 149.171.126.18 for HTTP on port 80.",
+  "sha256": "e49c9926d275218424d9118936edbc04ee7897f870b97442a48f7a12f9f2276b"
+ },
+ {
+  "clause_id": "CT-0218-13",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.13, 149.171.126.14, 149.171.126.16 and 149.171.126.19 for AJP on port 8009.",
+  "sha256": "c106e54b547ea4c2a16b665043209626ce7d94e59a80c5dcab25eec73422b70e"
+ },
+ {
+  "clause_id": "CT-0218-14",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards server 149.171.126.16 for HTTP alternate on port 8088.",
+  "sha256": "d9a02ac452c7129915a1aa21dc3eaa8f1a53fc0cf78132d9382a5ba7e57de05b"
+ },
+ {
+  "clause_id": "CT-0218-15",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.11, 149.171.126.13 and 149.171.126.18 for HTTP management on port 8089.",
+  "sha256": "ef315be690b33e7cd6cd0ca90e3376d3ff79f7717c217ea27b096f01cb006ae7"
+ },
+ {
+  "clause_id": "CT-0218-16",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.13, 149.171.126.15 and 149.171.126.16 for iSCSI on port 860.",
+  "sha256": "fc4453c8c73e4f87e1bbddcfcd1224abe21e4b85c4c188f0a28361fbbb69b318"
+ },
+ {
+  "clause_id": "CT-0218-17",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.11, 149.171.126.13, 149.171.126.15, 149.171.126.18 and 149.171.126.19 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "00d2990c39fa518be18c834be6e4b23533f61e25ba48fc334f6160d83dd55991"
+ },
+ {
+  "clause_id": "CT-0218-18",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the External Peer network are allowed to open TCP sessions towards servers 149.171.126.13 and 149.171.126.15 for secure shell (SSH).",
+  "sha256": "4f9b61d6bdc1b70e03185561dc8673f46a9a40afdc37bd2b9f11747345ae201d"
+ },
+ {
+  "clause_id": "CT-0218-19",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Devices in the Infrastructure segment are allowed to open UDP sessions towards devices in the Infrastructure segment for name resolution (DNS).",
+  "sha256": "4b045cc39d90f87c05778f2a8f84a0f1d302241a7e56cf28f5be07f0889849ed"
+ },
+ {
+  "clause_id": "CT-0218-20",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Devices in the Infrastructure segment are allowed to open ICMP sessions towards hosts on the External Peer network for port 0.",
+  "sha256": "80de8634f8753f5baf4113c6be40b09d854dd28170165e49128e03d932e6734b"
+ },
+ {
+  "clause_id": "CT-0218-21",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Devices in the Infrastructure segment are allowed to open UDP sessions towards devices in the Infrastructure segment for NetBIOS datagram on port 138.",
+  "sha256": "731e25fd0060f3d15dbc5dfbe9e76fcb51270c94630f8eeab558f1260b275bbd"
+ },
+ {
+  "clause_id": "CT-0218-22",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Devices in the Infrastructure segment are allowed to open TCP sessions towards devices in the Infrastructure segment for any port in the registered range 1024 to 49151.",
+  "sha256": "935d2a9cc37971cf203d556b406f5b38a29f2fb7d051111c77afc942ecfdd62c"
+ },
+ {
+  "clause_id": "CT-0218-23",
+  "version": "v2",
+  "normative": true,
+  "text": "Change ticket approved on 18 February 2015, applying from policy version 2. Hosts on the Server network are allowed to open TCP sessions towards hosts on the External Peer network for FTP data transfers.",
+  "sha256": "3075a70455858bb451dbaaf222e424e43cbcd88601d436a577f083c9516611b3"
+ }
+]

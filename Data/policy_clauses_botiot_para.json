@@ -1,0 +1,218 @@
+[
+ {
+  "clause_id": "A-1",
+  "version": "v1",
+  "normative": false,
+  "default_deny": false,
+  "text": "Address plan: Device network 192.168.100.0/24 except the Gateway 192.168.100.1 and the Peer hosts 192.168.100.147 to 192.168.100.150; Multicast group range 224.0.0.0/4 and ff00::/8; IPv6 link-local hosts fe80::/10; every other address is on the Internet.",
+  "sha256": "434835983910beed10d02a403bf2570aa07c6169c7dd5e5ff717941f9f991dfc"
+ },
+ {
+  "clause_id": "A-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": true,
+  "text": "Traffic that no section of this standard or approved change ticket allows is blocked.",
+  "sha256": "aa45b9bccc809cac2e5126380966abe42c8154b4f37b8c14467220cff66d9ffc"
+ },
+ {
+  "clause_id": "S-1",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open ARP sessions towards hosts 192.168.100.1 and 192.168.100.7 for traffic without a port number.",
+  "sha256": "37aa725421464604a61b9b47d5200eecbbe131602ee17409861773f8c8ab9da2"
+ },
+ {
+  "clause_id": "S-2",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open TCP sessions towards host 192.168.100.3 for port 0.",
+  "sha256": "4130939cf40f149380213c563cdcd27ab4b1295465670baf706ac1bd7ebeb118"
+ },
+ {
+  "clause_id": "S-3",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "379d1f453fadaaadd903dce5dd850b17ec3f6d91a7cd8f79e2f3b4e25f23a5b7"
+ },
+ {
+  "clause_id": "S-4",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open TCP sessions towards hosts 192.168.100.3 and 192.168.100.5 for HTTP on port 80.",
+  "sha256": "7d2ded17a25856988999a0544dc4040e028afa8470554d4d729dcabdd4300766"
+ },
+ {
+  "clause_id": "S-5",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open TCP sessions towards hosts on the Internet for MQTT over TLS on port 8883.",
+  "sha256": "47a1b6035f6a18084fa69b7a7a17fe7f2d9747ae771dc1c924fd51dcad282f9b"
+ },
+ {
+  "clause_id": "S-6",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open TCP sessions towards hosts 192.168.100.4 and 192.168.100.55 for any port in the registered range 1024 to 49151.",
+  "sha256": "5b0c60f18f7cb9765a66414153a371a0874074c1a699b59adaf82eefbec66c2d"
+ },
+ {
+  "clause_id": "S-7",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "3b49c8c8fd3bca19788ee4346f8690bb7e9d2909942218d4c157cbb8cdc215e0"
+ },
+ {
+  "clause_id": "S-8",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards the Broadcast address for NetBIOS datagram on port 138.",
+  "sha256": "2746744a30b301c25977144dea002f9104a836261f3483eb8ae481eafc9d1075"
+ },
+ {
+  "clause_id": "S-9",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards hosts on the Internet for DNS on port 53.",
+  "sha256": "ac9db1a89108613ae7e8c114850a6fcd0774bd91895c274e64c89cb416a80e99"
+ },
+ {
+  "clause_id": "S-10",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards host 192.168.100.1 for DNS on port 53.",
+  "sha256": "484754dd1e764b09f9d024644fcfd1b5ee32c10259f2931d2aaf4b63c364cecb"
+ },
+ {
+  "clause_id": "S-11",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards host 192.168.100.3 for whoami on port 565.",
+  "sha256": "76d2599693210698acff291670f952d2539254c7eaf92ca8666f9eafb8dc4636"
+ },
+ {
+  "clause_id": "S-12",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards host 192.168.100.1 for DHCP on port 67.",
+  "sha256": "0b5560c150d448dd2fdf668135b772b54f0f050e8d66d532ef502d1a072352ab"
+ },
+ {
+  "clause_id": "S-13",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards host 192.168.100.5 for HTTP on port 80.",
+  "sha256": "ba3194c9b0024b573727db6459e83703fbf711afd863c5fa1496db9688972603"
+ },
+ {
+  "clause_id": "S-14",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "1eba5f8ebd008801b81fc810a24614d02961c207803e9358efb2b09209b017f0"
+ },
+ {
+  "clause_id": "S-15",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "Hosts on the Device network are allowed to open UDP sessions towards host 192.168.100.46 for any port in the registered range 1024 to 49151.",
+  "sha256": "7e25e417cb287e18a955948e62cd9450dd3e9dab735f0159b90266a436cf60bc"
+ },
+ {
+  "clause_id": "S-16",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Gateway is allowed to open ARP sessions towards hosts 192.168.100.3, 192.168.100.4, 192.168.100.27, 192.168.100.147, 192.168.100.148, 192.168.100.149 and 192.168.100.150 for traffic without a port number.",
+  "sha256": "5fe4ac12f689bb7615d5ab4e8a31bafb61b0908b726d739352e449d36450f21d"
+ },
+ {
+  "clause_id": "S-17",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IPv6 link-local hosts are allowed to open IPV6-ICMP sessions towards the Multicast group range for port 0.",
+  "sha256": "b18faae5ad6563e4c55fe369f9b10a8d6c6d2ca3b7aaf76492229f368a42bd2e"
+ },
+ {
+  "clause_id": "S-18",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "IPv6 link-local hosts are allowed to open UDP sessions towards the Multicast group range for any port in the registered range 1024 to 49151.",
+  "sha256": "58c25cea3e39a4a7b02b9ca9f0447ef1e6af1a5bcf718faf785f6820df852c18"
+ },
+ {
+  "clause_id": "S-19",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts are allowed to open ARP sessions towards host 192.168.100.1 for traffic without a port number.",
+  "sha256": "2f59e60e8ca2864e9aa20e22af1e3c1e87015806528651e58d8cafa2b093a163"
+ },
+ {
+  "clause_id": "S-20",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts are allowed to open TCP sessions towards hosts on the Internet for HTTPS on port 443.",
+  "sha256": "8d96bea04b57b7fd1368f49177ef851914fcec98d2108ce307fea204cdbf9a74"
+ },
+ {
+  "clause_id": "S-21",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts are allowed to open UDP sessions towards hosts on the Internet for NTP on port 123.",
+  "sha256": "1f91bffb1cc3f0956ac5676ed26f4aa5114d5a18c51755463fca6f036bd2d290"
+ },
+ {
+  "clause_id": "S-22",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts are allowed to open UDP sessions towards hosts on the Internet for DNS on port 53.",
+  "sha256": "84432d74e10372a5a8ede72d4f1f142055cb040702820463ef38105cd18a8457"
+ },
+ {
+  "clause_id": "S-23",
+  "version": "v1",
+  "normative": true,
+  "default_deny": false,
+  "text": "The Peer hosts are allowed to open UDP sessions towards the Multicast group range for mDNS on port 5353.",
+  "sha256": "f3824efe937bb7a0b75f8d960d5acd4d0d3843e1978b9ad4e4d6772dd91049d9"
+ },
+ {
+  "clause_id": "CT-0618-1",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 18 June 2018, applying from policy version 2. Hosts on the Device network are allowed to open UDP sessions towards the Broadcast address for NetBIOS name service on port 137.",
+  "sha256": "e010dbe206359f1ac3113de6d9dee1f36addc6bcef70c2964a1ed54fc6292790"
+ },
+ {
+  "clause_id": "CT-0618-2",
+  "version": "v2",
+  "normative": true,
+  "default_deny": false,
+  "text": "Change ticket approved on 18 June 2018, applying from policy version 2. Hosts on the Internet are allowed to open TCP sessions towards host 192.168.100.3 for any port in the dynamic range 49152 to 65535.",
+  "sha256": "e361c31bb8aedce31c64d462e8d2f39db903613fe9576a59513619f6fe36aab7"
+ }
+]

@@ -1,0 +1,7 @@
+src_role,dst,proto,service,n,version
+device,192.168.1.1,udp,port:53,938,v1
+device,external,tcp,port:1,4,v2
+device,external,tcp,port:53,41,v2
+device,external,tcp,port:80,65,v1
+device,external,udp,port:123,2949,v1
+external,192.168.1.198,icmp,noport,296,v1
